@@ -10,10 +10,10 @@ from rcc import Rcc
 
 PAIRS = [
     ('ThinkboxResources.pyc',
-     '/Users/Shared/deadline-icons-backup-20261215/orig-ThinkboxResources.pyc',
+     os.environ.get('ORIG_THINKBOX_PYC', '/path/to/orig-ThinkboxResources.pyc'),
      '/Applications/Thinkbox/Deadline10/Resources/python3/UI/ThinkboxUI/Resources/ThinkboxResources.pyc'),
     ('DeadlineResources.pyc',
-     '/Users/Shared/deadline-icons-backup-20261215/orig-DeadlineResources.pyc',
+     os.environ.get('ORIG_DEADLINE_PYC', '/path/to/orig-DeadlineResources.pyc'),
      '/Applications/Thinkbox/Deadline10/Resources/python3/UI/DeadlineUI/Resources/DeadlineResources.pyc'),
 ]
 

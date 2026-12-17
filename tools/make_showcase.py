@@ -1,4 +1,5 @@
 """生成 README 展示图：原始位图 vs 矢量补丁（离屏渲染，无 GUI）。"""
+import os
 import os, sys, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rcc import Rcc
@@ -10,7 +11,7 @@ from PyQt5.QtSvg import QSvgRenderer
 
 app = QApplication(sys.argv[:1])
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ORIG = '/Users/Shared/deadline-icons-backup-20261215/orig-ThinkboxResources.pyc'
+ORIG = os.environ.get('ORIG_THINKBOX_PYC', '/path/to/orig-ThinkboxResources.pyc')
 OUT = os.path.join(ROOT, 'docs', 'images')
 os.makedirs(OUT, exist_ok=True)
 MAN = json.load(open(os.path.join(ROOT, 'manifest.json')))
@@ -72,7 +73,7 @@ def panel_dock():
     W, H = 820, 268
     img = QImage(W, H, QImage.Format_ARGB32); img.fill(QColor('#f5f5f7'))
     p = QPainter(img); p.setRenderHints(QPainter.Antialiasing | QPainter.SmoothPixmapTransform)
-    orig = {e['name']: e['payload'] for e in Rcc('/Users/Shared/deadline-icons-backup-20261215/orig-DeadlineResources.pyc').entries}
+    orig = {e['name']: e['payload'] for e in Rcc(os.environ.get('ORIG_DEADLINE_PYC', '/path/to/orig-DeadlineResources.pyc')).entries}
     key = [k for k in orig if k.endswith('Deadline_Monitor_48.ico')][0]
     pmb = QPixmap(); pmb.loadFromData(orig[key])
     icon = QPixmap(os.path.join(ROOT, 'icons', 'monitor-icon.png'))
