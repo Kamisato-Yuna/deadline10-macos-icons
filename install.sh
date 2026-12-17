@@ -38,6 +38,18 @@ install -m 644 "$SRC/icons/worker-icon.png" "$RES/DeadlineWorkerIcon.png"
 install -m 644 "$SRC/icons/launcher-icon.png" "$RES/DeadlineLauncherIcon.png"
 install -m 644 "$SRC/icons/worker-tray.png" "$RES/DeadlineWorkerTray.png"
 install -m 644 "$SRC/icons/launcher-tray.png" "$RES/DeadlineLauncherTray.png"
+save_one() {  # save_one <abs file> —— 备份到与本轮相同的 stamp
+  [ -f "$1" ] && { mkdir -p "$BAK/$(dirname "${1#$ROOT/}")"; cp -p "$1" "$BAK/${1#$ROOT/}"; }
+}
+for app in DeadlineMonitor10 DeadlineWorker10 DeadlineLauncher10; do
+  [ -d "$ROOT/$app.app/Contents/Resources" ] && {
+    case $app in
+      DeadlineMonitor10) save_one "$ROOT/$app.app/Contents/Resources/DeadlineMonitor.icns" ;;
+      DeadlineWorker10)  save_one "$ROOT/$app.app/Contents/Resources/DeadlineWorker.icns" ;;
+      DeadlineLauncher10) save_one "$ROOT/$app.app/Contents/Resources/DeadlineLauncher.icns"; save_one "$ROOT/$app.app/Contents/Resources/DeadlineWorker.icns" ;;
+    esac
+  }
+done
 for app in DeadlineMonitor10 DeadlineWorker10 DeadlineLauncher10; do
   [ -d "$ROOT/$app.app/Contents/Resources" ] && {
     case $app in
@@ -54,8 +66,9 @@ echo "== 2/4 Qt 资源图标（按名字重放，未匹配条目会跳过）"
 "$PY" -I "$SRC/tools/patch_ui_refs.py" --root "$ROOT" --backup-stamp "$STAMP"
 
 echo "== 3/4 运行时渲染补丁（HiDPI / 菜单 / 进度条 / 按钮）"
-install -m 644 "$SRC/runtime/deadline_hidpi.py" "$SP/deadline_hidpi.py"
 [ -f "$SP/sitecustomize.py" ] && cp -p "$SP/sitecustomize.py" "$BAK/sitecustomize.py"
+[ -f "$SP/deadline_hidpi.py" ] && cp -p "$SP/deadline_hidpi.py" "$BAK/deadline_hidpi.py"
+install -m 644 "$SRC/runtime/deadline_hidpi.py" "$SP/deadline_hidpi.py"
 install -m 644 "$SRC/runtime/sitecustomize.py" "$SP/sitecustomize.py"
 
 echo "== 4/4 刷新系统图标缓存"
@@ -65,8 +78,10 @@ if [ "${SKIP_SYSTEM_REFRESH:-0}" != 1 ]; then
   killall Dock 2>/dev/null || true
 fi
 
+HAD_SITECUSTOMIZE=0; [ -f "$BAK/sitecustomize.py" ] && HAD_SITECUSTOMIZE=1
 cat > "$BAK/install-info.txt" <<EOF
 date=$STAMP
+had_sitecustomize=$HAD_SITECUSTOMIZE
 root=$ROOT
 sp=$SP
 EOF

@@ -13,10 +13,19 @@ done
 echo "使用备份: $STAMP"
 SP=$(sed -n 's/^sp=//p' "$BAKROOT/$STAMP/install-info.txt" 2>/dev/null)
 if [ -n "$SP" ]; then
-  rm -f "$SP/deadline_hidpi.py"
-  [ -f "$BAKROOT/$STAMP/sitecustomize.py" ] && cp -p "$BAKROOT/$STAMP/sitecustomize.py" "$SP/sitecustomize.py"
+  if [ -f "$BAKROOT/$STAMP/deadline_hidpi.py" ]; then
+    cp -p "$BAKROOT/$STAMP/deadline_hidpi.py" "$SP/deadline_hidpi.py"
+  else
+    rm -f "$SP/deadline_hidpi.py"
+  fi
+  if [ -f "$BAKROOT/$STAMP/sitecustomize.py" ]; then
+    cp -p "$BAKROOT/$STAMP/sitecustomize.py" "$SP/sitecustomize.py"
+  else
+    # 安装前没有 sitecustomize：确认是本次装的 shim 再删，避免误删别人的
+    if grep -q 'deadline_hidpi' "$SP/sitecustomize.py" 2>/dev/null; then rm -f "$SP/sitecustomize.py"; fi
+  fi
 fi
-( cd "$BAKROOT/$STAMP" && find . -type f ! -name install-info.txt ! -name sitecustomize.py | while read f; do
+( cd "$BAKROOT/$STAMP" && find . -type f ! -name install-info.txt ! -name sitecustomize.py ! -name deadline_hidpi.py | while read f; do
     rel=${f#./}
     [ -f "$ROOT/$rel" ] && cp -p "$f" "$ROOT/$rel"
   done )

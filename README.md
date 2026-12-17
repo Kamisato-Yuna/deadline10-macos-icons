@@ -1,77 +1,124 @@
-# Deadline 10 外观替换包
+# Deadline 10 macOS Retina Icon Pack
 
-把 Thinkbox Deadline 10 客户端在 macOS 上的图标与渲染改成本项目的样式（lucide/SF Symbols 线条图标、Retina 清晰、进度条重绘、若干 UI 小修）。**与机器无关，可在任意 macOS + Deadline 10 客户端复用；客户端升级后重跑一次即可。**
+**Bring Deadline 10 into focus on Retina.** Sharper icons, cleaner controls, and an update path you can replay.
 
-## 获取
+High-resolution app and Dock icons, vector Qt resource icons, and focused HiDPI fixes for the Deadline 10 macOS client.
 
-```sh
-git clone https://github.com/Kamisato-Yuna/deadline-appearance.git
-cd deadline-appearance
-```
+<p align="center"><img src="docs/images/icons.png" alt="Toolbar and menu icons: stock bitmaps beside crisp vector replacements at 2x Retina" width="720"></p>
 
-## 快速使用
+<p align="center">
+  <a href="https://github.com/Kamisato-Yuna/deadline10-macos-icons"><img alt="Platform: macOS" src="https://img.shields.io/badge/platform-macOS-111111?logo=apple&amp;logoColor=white"></a>
+  <a href="https://github.com/Kamisato-Yuna/deadline10-macos-icons"><img alt="Deadline 10" src="https://img.shields.io/badge/Deadline-10-3454D1"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
+</p>
 
-```sh
-sudo sh install.sh                 # 默认 /Applications/Thinkbox/Deadline10
-sudo sh install.sh --root /path    # 客户端装在别处
-sh verify.sh                       # 只读核对
-sudo sh revert.sh                  # 还原上一次安装
-```
-
-安装后重启 `DeadlineMonitor10` / `DeadlineWorker10` / `DeadlineLauncher10`（`osascript -e 'tell application "DeadlineMonitor10" to quit'` 再 `open`）。Dock 缓存会自动清；个别情况下 Dock 需要一两分钟才换图。
-
-## 包内结构
-
-```
-install.sh / revert.sh / verify.sh   安装、回滚、核对
-manifest.json                        资源替换清单（按名字，不按偏移）
-assets/                              manifest 用到的二进制（按 sha256 去重）
-icons/                               icns、Dock 1024 PNG、菜单栏托盘 PNG
-runtime/deadline_hidpi.py            运行时渲染补丁（与版本无关）
-runtime/sitecustomize.py             在 Deadline 自带 Python 启动时加载上面的补丁
-tools/rcc.py                         pyrcc5 资源 pyc 读写（解析/按名字重写）
-tools/apply_resources.py             按 manifest 替换两个资源 pyc
-tools/patch_ui_refs.py               把 UI pyc 里 .png 引用改成 .svg，并把 Dock 图标指向磁盘 PNG
-tools/build_assets.py                重新生成 manifest+assets（打包维护用）
-```
-
-## 它到底改了哪四层
-
-1. **应用图标**：`DeadlineMonitor.icns` / `DeadlineWorker.icns` / `DeadlineLauncher.icns`，以及 `Resources/Deadline{Monitor,Worker,Launcher}Icon.png`（1024 Dock 图标）和 `Deadline{Worker,Launcher}Tray.png`（菜单栏白线条图标）。
-2. **Qt 资源里的位图**：`ThinkboxResources.pyc` 268 条、`DeadlineResources.pyc` 35 条，按资源名替换。ThinkboxUI 的 249 个 `.png` 同时改名为 `.svg`（矢量，按需放大不糊）；DeadlineUI 的 18 个 `*_16..128.ico` 换成内含 256px PNG 的单档 ICO。
-3. **UI 代码里的引用**：65 个 UI pyc 中把对应 `.png` 引用改成 `.svg`，并把 `Deadline_{Monitor,Worker,Launcher}[_48].ico` 这些 Dock/托盘常量指向磁盘上的 1024 PNG。
-4. **运行时补丁**（`deadline_hidpi.py`，进程内生效、不改文件）：
-   - `HiDpiStyle`：Qt 5.12 的 `QStyle::drawControl(CE_ToolButtonLabel)` 用 `QIcon::pixmap(iconSize)` 不乘 dpr，图标 16px 放大 2 倍出台阶；改为 `QIcon::paint()` 按设备像素比绘制。
-   - `QMenuPlus.paintAction`：Deadline 自绘菜单把物理像素当逻辑像素，Retina 下图标偏左上并被裁；重画时用 `QIcon(option.icon)` 拷贝、16×16 占位排文字、再按同一列几何绘制真图标。
-   - `CollapsibleGroupBox.paintEvent`：标题矩形按 style 字体量宽、按控件字体绘制，差几像素切掉尾字（"Status"→"Statu"）；放宽标���矩形修复。
-   - `JobProgressBar/TaskProgressBar.paintProgressBar`：改成连续圆角条 + 轻渐变 + 1px 分隔线。
-   - 浏览按钮「…」：`RepositoryConnectionForm` 里四个按钮原生尺寸 25×20，macOS 原生样式会画成竖胶囊；在 Show/Polish 后用 `QTimer` 延后 `setFixedSize(34,26)`（同步改会段错误）。
-
-## 客户端升级后
-
-Deadline 升级会覆盖上面第 1–3 层（第 4 层在 site-packages，通常保留）。升级后直接重跑：
+## Quick start
 
 ```sh
+git clone https://github.com/Kamisato-Yuna/deadline10-macos-icons.git
+cd deadline10-macos-icons
 sudo sh install.sh
 ```
 
-- `apply_resources.py` / `patch_ui_refs.py` 都是**按名字重放**，不依赖文件偏移；新版本里已存在且内容不同的条目会重新替换。
-- 输出里的「未匹配」表示新版客户端删掉了该资源，**跳过即可**；大量未匹配才需要更新 manifest（见下）。
-- 每次安装都会在 `$ROOT/.deadline-appearance-backup/<时间戳>/` 保留被覆盖的原文件；`revert.sh` 用最近一次。
+macOS only. The installer needs administrator privileges for the default client location.
 
-## 维护：换图标/加资源
+## At a glance
 
-1. 把新的 PNG（128px 或 1024px，文件名沿用 Deadline 原资源名）放进生成目录，改好当前机器上的客户端资源。
-2. 重新生成清单：
-   ```sh
-   <deadline>/Resources/python3/python -I tools/build_assets.py
-   ```
-   它对比 `orig-*` 备份与当前安装，按名字归类「替换 / 改名」并写入 `assets/` 与 `manifest.json`。
-3. `install.sh` 与 `verify.sh` 自测通过后再分发。
+| What | How |
+|---|---|
+| Target | Deadline 10 client on macOS |
+| Contents | App icons, named Qt resource replacements, and a PyQt runtime fix |
+| Reference client | Qt 5.12 · PyQt5 5.14.2 · Python 3.10 |
+| Install | `sudo sh install.sh` |
+| Undo | `sudo sh revert.sh` restores the newest timestamped backup |
 
-## 已知边界
+**Contents:** [Highlights](#highlights) · [Before and after](#before-and-after) · [Verify](#verify) · [Revert](#revert) · [Client updates](#client-updates) · [Compatibility](#compatibility) · [License](#license)
 
-- 只对 **Deadline 10 / Qt 5.12 / Python 3.10** 验证过。
-- 运行时补丁关闭：环境变量 `DEADLINE_NO_HIDPI_FIX=1`，或删掉 site-packages 里的 `sitecustomize.py`（`deadline_hidpi.py` 留着无副作用）。
-- 资源 pyc 重写后是「未压缩存储」，文件会比原版大（Thinkbox 约 2.3MB），不影响加载。
-- 修改的是安装目录，需要管理员权限；**不建议**在 Deadline 升级进行中安装。
+## Highlights
+
+- **Retina resource icons.** Replaces mapped 16 px bitmap UI icons with crisp vector assets and higher-resolution color variants.
+- **App and Dock icons.** Replaces a 48 px source icon with 1024 px artwork, and refreshes app, Dock, and menu-bar assets.
+- **Cleaner Qt controls.** HiDPI-aware toolbar icons, centered menu icons, unclipped group-box titles, rounded progress bars, and browse buttons resized from 25 × 20 to 34 × 26.
+- **Reference-client coverage.** The manifest has 303 entries across two resource modules (268 + 35) and 124 unique payloads by SHA-256. On the reference client, 66 UI `.pyc` icon references point to replacement SVGs.
+
+## Before and after
+
+<p align="center"><img src="docs/images/dock.png" alt="A 48 px source icon beside its 1024 px replacement" width="820"></p>
+
+*Dock icon: 48 px source artwork → 1024 px replacement.*
+
+<p align="center"><img src="docs/images/progress.png" alt="Hard-edged progress bars beside rounded bars with narrow separators and a vertical gradient" width="760"></p>
+
+*Progress bars: hard edges and 2 px gaps → rounded bars with 1 px separators and a vertical gradient.*
+
+## Client updates
+
+> **Updates stay replayable.** The installer matches resource names in the installed client and ships no patched client `.pyc` files. After a client update, run `sudo sh install.sh` again. Matching entries are reapplied; missing names are reported and skipped.
+
+The installer updates only resources and UI references it can match. If a client update renames or removes resources, those entries are skipped and the manifest may need an update.
+
+## Install
+
+For a client installed somewhere else:
+
+```sh
+sudo sh install.sh --root "/path/to/Deadline10"
+```
+
+Restart `DeadlineMonitor10`, `DeadlineWorker10`, and `DeadlineLauncher10` after installation. The installer refreshes the macOS icon cache and restarts Dock. Do not install while a client update is in progress.
+
+## Verify
+
+`verify.sh` is read-only. It checks resource replacements, UI references, runtime files, and selected icons.
+
+```sh
+sh verify.sh
+```
+
+For a custom install root:
+
+```sh
+DEADLINE_ROOT="/path/to/Deadline10" sh verify.sh
+```
+
+## Revert
+
+Each install saves a timestamped backup under `<Deadline root>/.deadline-appearance-backup/<stamp>/`. Revert restores the client files recorded in the newest backup, including replaced app-bundle `.icns` files and any pre-existing `deadline_hidpi.py` or `sitecustomize.py`.
+
+```sh
+sudo sh revert.sh
+```
+
+For a custom install root:
+
+```sh
+sudo env DEADLINE_ROOT="/path/to/Deadline10" sh revert.sh
+```
+
+If no `sitecustomize.py` existed before installation, revert removes the installed shim only when it finds the `deadline_hidpi` marker. macOS-generated files, such as icon caches, are outside the file restore.
+
+## How it works
+
+The pack ships icon assets, resource-name mappings, and a PyQt runtime module. The installer applies matching resource replacements and updates matching icon references in the installed client's UI bytecode.
+
+The runtime fix uses Qt's device-pixel ratio when drawing toolbar icons. It also adjusts menu icons, group-box titles, progress bars, and browse-button sizing.
+
+## Compatibility
+
+- **Platform:** macOS only. Windows and Linux are not supported.
+- **Disable runtime fixes:** Set `DEADLINE_NO_HIDPI_FIX=1` in the Deadline process environment. Icon and resource replacements remain installed.
+- **Stale Dock icon:** Restart Dock or log out and back in if macOS still shows an old icon.
+
+## Contributing
+
+Bug reports and focused pull requests are welcome. Include the macOS and Deadline versions and a clear reproduction. Do not submit client backups or patched client `.pyc` files.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
+## 中文简介
+
+为 macOS 上的 Deadline 10 提供 Retina 高清图标与 Qt 界面优化。<br>
+安装器按资源名称匹配；客户端更新后可重新运行。<br>
+安装会备份并修改客户端文件，可运行 `sudo sh revert.sh` 还原最近一次安装。
