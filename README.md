@@ -2,6 +2,13 @@
 
 把 Thinkbox Deadline 10 客户端在 macOS 上的图标与渲染改成本项目的样式（lucide/SF Symbols 线条图标、Retina 清晰、进度条重绘、若干 UI 小修）。**与机器无关，可在任意 macOS + Deadline 10 客户端复用；客户端升级后重跑一次即可。**
 
+## 获取
+
+```sh
+git clone https://github.com/Kamisato-Yuna/deadline-appearance.git
+cd deadline-appearance
+```
+
 ## 快速使用
 
 ```sh
