@@ -1,0 +1,1827 @@
+{
+ "files": {
+  "DeadlineResources.pyc": [
+   {
+    "asset": "deadlineresources/3c20992557c9cfa0.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Balancer_16.ico",
+    "sha256": "3c20992557c9cfa0969f3e1ae0f972457974bcc5c75e568150f1c17bb2f9676c",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Balancer_16.ico"
+   },
+   {
+    "asset": "deadlineresources/3c20992557c9cfa0.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Balancer_24.ico",
+    "sha256": "3c20992557c9cfa0969f3e1ae0f972457974bcc5c75e568150f1c17bb2f9676c",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Balancer_24.ico"
+   },
+   {
+    "asset": "deadlineresources/3c20992557c9cfa0.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Balancer_32.ico",
+    "sha256": "3c20992557c9cfa0969f3e1ae0f972457974bcc5c75e568150f1c17bb2f9676c",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Balancer_32.ico"
+   },
+   {
+    "asset": "deadlineresources/3c20992557c9cfa0.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Balancer_48.ico",
+    "sha256": "3c20992557c9cfa0969f3e1ae0f972457974bcc5c75e568150f1c17bb2f9676c",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Balancer_48.ico"
+   },
+   {
+    "asset": "deadlineresources/7b72f77c838e6433.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Config_16.ico",
+    "sha256": "7b72f77c838e6433e024af75acdbcd8c54fad4a66d09d1e350ce1f83e7ed72e4",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Config_16.ico"
+   },
+   {
+    "asset": "deadlineresources/7b72f77c838e6433.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Config_32.ico",
+    "sha256": "7b72f77c838e6433e024af75acdbcd8c54fad4a66d09d1e350ce1f83e7ed72e4",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Config_32.ico"
+   },
+   {
+    "asset": "deadlineresources/2aa9da7b57abfb15.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Job_Monitor_16.ico",
+    "sha256": "2aa9da7b57abfb15ec9faef43bfc4c9372ae78d76f3762b99ceaa2269ce724e1",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Job_Monitor_16.ico"
+   },
+   {
+    "asset": "deadlineresources/2aa9da7b57abfb15.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Job_Monitor_32.ico",
+    "sha256": "2aa9da7b57abfb15ec9faef43bfc4c9372ae78d76f3762b99ceaa2269ce724e1",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Job_Monitor_32.ico"
+   },
+   {
+    "asset": "deadlineresources/c8ca17d164c7c331.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher.ico",
+    "sha256": "c8ca17d164c7c331a13556bc3cd6c50e979ccffc729cc2dae2029154cf60913f",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher.ico"
+   },
+   {
+    "asset": "deadlineresources/13611f3b04024396.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_128.ico",
+    "sha256": "13611f3b04024396d2ab46e9bca82d7ccb55a06b1a2455fee1101a6da2c129a5",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_128.ico"
+   },
+   {
+    "asset": "deadlineresources/13611f3b04024396.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_16.ico",
+    "sha256": "13611f3b04024396d2ab46e9bca82d7ccb55a06b1a2455fee1101a6da2c129a5",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_16.ico"
+   },
+   {
+    "asset": "deadlineresources/13611f3b04024396.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_24.ico",
+    "sha256": "13611f3b04024396d2ab46e9bca82d7ccb55a06b1a2455fee1101a6da2c129a5",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_24.ico"
+   },
+   {
+    "asset": "deadlineresources/da1c623d01aba41c.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_256.ico",
+    "sha256": "da1c623d01aba41c83dadf6276e220796e33dfa5b75b99828010b84bec27a591",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_256.ico"
+   },
+   {
+    "asset": "deadlineresources/13611f3b04024396.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_32.ico",
+    "sha256": "13611f3b04024396d2ab46e9bca82d7ccb55a06b1a2455fee1101a6da2c129a5",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_32.ico"
+   },
+   {
+    "asset": "deadlineresources/13611f3b04024396.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_48.ico",
+    "sha256": "13611f3b04024396d2ab46e9bca82d7ccb55a06b1a2455fee1101a6da2c129a5",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_48.ico"
+   },
+   {
+    "asset": "deadlineresources/13611f3b04024396.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_64.ico",
+    "sha256": "13611f3b04024396d2ab46e9bca82d7ccb55a06b1a2455fee1101a6da2c129a5",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Launcher_64.ico"
+   },
+   {
+    "asset": "deadlineresources/c6af813d754fd074.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_128.ico",
+    "sha256": "c6af813d754fd0741da891abc017ca190a212c1823ae599d3a269e5583c5208e",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_128.ico"
+   },
+   {
+    "asset": "deadlineresources/c6af813d754fd074.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_16.ico",
+    "sha256": "c6af813d754fd0741da891abc017ca190a212c1823ae599d3a269e5583c5208e",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_16.ico"
+   },
+   {
+    "asset": "deadlineresources/c6af813d754fd074.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_24.ico",
+    "sha256": "c6af813d754fd0741da891abc017ca190a212c1823ae599d3a269e5583c5208e",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_24.ico"
+   },
+   {
+    "asset": "deadlineresources/c6af813d754fd074.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_32.ico",
+    "sha256": "c6af813d754fd0741da891abc017ca190a212c1823ae599d3a269e5583c5208e",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_32.ico"
+   },
+   {
+    "asset": "deadlineresources/c6af813d754fd074.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_32_only.ico",
+    "sha256": "c6af813d754fd0741da891abc017ca190a212c1823ae599d3a269e5583c5208e",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_32_only.ico"
+   },
+   {
+    "asset": "deadlineresources/c6af813d754fd074.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_48.ico",
+    "sha256": "c6af813d754fd0741da891abc017ca190a212c1823ae599d3a269e5583c5208e",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_48.ico"
+   },
+   {
+    "asset": "deadlineresources/c6af813d754fd074.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_64.ico",
+    "sha256": "c6af813d754fd0741da891abc017ca190a212c1823ae599d3a269e5583c5208e",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Monitor_64.ico"
+   },
+   {
+    "asset": "deadlineresources/22cc9a6597befc0d.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Pulse_16.ico",
+    "sha256": "22cc9a6597befc0d5aee7aea7e36b9578f1a8ec0287c3ccb8f6fe9df7248bd74",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Pulse_16.ico"
+   },
+   {
+    "asset": "deadlineresources/22cc9a6597befc0d.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Pulse_24.ico",
+    "sha256": "22cc9a6597befc0d5aee7aea7e36b9578f1a8ec0287c3ccb8f6fe9df7248bd74",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Pulse_24.ico"
+   },
+   {
+    "asset": "deadlineresources/22cc9a6597befc0d.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Pulse_32.ico",
+    "sha256": "22cc9a6597befc0d5aee7aea7e36b9578f1a8ec0287c3ccb8f6fe9df7248bd74",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Pulse_32.ico"
+   },
+   {
+    "asset": "deadlineresources/22cc9a6597befc0d.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Pulse_48.ico",
+    "sha256": "22cc9a6597befc0d5aee7aea7e36b9578f1a8ec0287c3ccb8f6fe9df7248bd74",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Pulse_48.ico"
+   },
+   {
+    "asset": "deadlineresources/3e045035f3be166a.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker.ico",
+    "sha256": "3e045035f3be166afaa235d6cddc60fc860d9c28405b1c7ad52f6ee07afc754a",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker.ico"
+   },
+   {
+    "asset": "deadlineresources/fd1daeb0a88faa94.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_128.ico",
+    "sha256": "fd1daeb0a88faa94a031209e69e7152351dd26d181aa263d7402e571cec2d929",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_128.ico"
+   },
+   {
+    "asset": "deadlineresources/fd1daeb0a88faa94.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_16.ico",
+    "sha256": "fd1daeb0a88faa94a031209e69e7152351dd26d181aa263d7402e571cec2d929",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_16.ico"
+   },
+   {
+    "asset": "deadlineresources/fd1daeb0a88faa94.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_24.ico",
+    "sha256": "fd1daeb0a88faa94a031209e69e7152351dd26d181aa263d7402e571cec2d929",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_24.ico"
+   },
+   {
+    "asset": "deadlineresources/8c51c6949c6a4406.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_256.ico",
+    "sha256": "8c51c6949c6a440635d6f568748a2adc60a7a1368e20924011471373775df8a9",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_256.ico"
+   },
+   {
+    "asset": "deadlineresources/fd1daeb0a88faa94.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_32.ico",
+    "sha256": "fd1daeb0a88faa94a031209e69e7152351dd26d181aa263d7402e571cec2d929",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_32.ico"
+   },
+   {
+    "asset": "deadlineresources/fd1daeb0a88faa94.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_48.ico",
+    "sha256": "fd1daeb0a88faa94a031209e69e7152351dd26d181aa263d7402e571cec2d929",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_48.ico"
+   },
+   {
+    "asset": "deadlineresources/fd1daeb0a88faa94.bin",
+    "from": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_64.ico",
+    "sha256": "fd1daeb0a88faa94a031209e69e7152351dd26d181aa263d7402e571cec2d929",
+    "to": "DeadlineUI/DeadlineUI/Icons/Deadline_Worker_64.ico"
+   }
+  ],
+  "ThinkboxResources.pyc": [
+   {
+    "asset": "thinkboxresources/7440e279c8c97acb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Add.png",
+    "sha256": "7440e279c8c97acb2a06dad4d11f83ebf54304b194966d98f3187e4bf199cc37",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Add.svg"
+   },
+   {
+    "asset": "thinkboxresources/7440e279c8c97acb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Add_Dark.png",
+    "sha256": "7440e279c8c97acb2a06dad4d11f83ebf54304b194966d98f3187e4bf199cc37",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Add_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/52f7c034d3e52c0f.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Alpha_16.png",
+    "sha256": "52f7c034d3e52c0f3d5973052add9d28ac5b2401cdc3ad356f9e4310dc29b799",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Alpha_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/adf45dc49cf5521c.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Archive_16.png",
+    "sha256": "adf45dc49cf5521c82823825e05aca8f81c58a2fd2a8d392912edd80a72fb33e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Archive_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/afea112561a7623a.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Balancer_16.png",
+    "sha256": "afea112561a7623ac1dae19982075a4f027f6394308e036725981c9b11b7e499",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Balancer_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/afea112561a7623a.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Balancer_32.png",
+    "sha256": "afea112561a7623ac1dae19982075a4f027f6394308e036725981c9b11b7e499",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Balancer_32.svg"
+   },
+   {
+    "asset": "thinkboxresources/afea112561a7623a.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Balancer_Dark_16.png",
+    "sha256": "afea112561a7623ac1dae19982075a4f027f6394308e036725981c9b11b7e499",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Balancer_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/afea112561a7623a.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Balancer_Dark_32.png",
+    "sha256": "afea112561a7623ac1dae19982075a4f027f6394308e036725981c9b11b7e499",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Balancer_Dark_32.svg"
+   },
+   {
+    "asset": "thinkboxresources/f5f72a8609cde8af.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark.png",
+    "sha256": "f5f72a8609cde8af25833250ce3751676b807369948f9499e6a9707f3c6f632e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark.svg"
+   },
+   {
+    "asset": "thinkboxresources/f5f72a8609cde8af.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark_16.png",
+    "sha256": "f5f72a8609cde8af25833250ce3751676b807369948f9499e6a9707f3c6f632e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/f5f72a8609cde8af.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark_Dark.png",
+    "sha256": "f5f72a8609cde8af25833250ce3751676b807369948f9499e6a9707f3c6f632e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/f5f72a8609cde8af.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark_Dark_16.png",
+    "sha256": "f5f72a8609cde8af25833250ce3751676b807369948f9499e6a9707f3c6f632e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/89ca6042b1dd49ec.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark_Edit_16.png",
+    "sha256": "89ca6042b1dd49ec6a02e9c428e689a437c7a0dda50670178f6c5230181705c4",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark_Edit_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/89ca6042b1dd49ec.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark_Edit_Dark_16.png",
+    "sha256": "89ca6042b1dd49ec6a02e9c428e689a437c7a0dda50670178f6c5230181705c4",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Bookmark_Edit_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/00829108130cd36b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Box_16.png",
+    "sha256": "00829108130cd36b94fa14c431b8897f9566e5b39c11d2a214df9fce940481d3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Box_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/00829108130cd36b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Box_Dark_16.png",
+    "sha256": "00829108130cd36b94fa14c431b8897f9566e5b39c11d2a214df9fce940481d3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Box_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/42cab12df4db2155.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Calendar_16.png",
+    "sha256": "42cab12df4db2155faac7a40eae94f658023af71ddd19a56dade6c4e8d938e06",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Calendar_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/42cab12df4db2155.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Calendar_Dark_16.png",
+    "sha256": "42cab12df4db2155faac7a40eae94f658023af71ddd19a56dade6c4e8d938e06",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Calendar_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/d4a13cd9a709fedf.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Check_16.png",
+    "sha256": "d4a13cd9a709fedf999858800ca87dcea4398399fedf5a26fa9736b8403320eb",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Check_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8e5e746d8f2bff70.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Check_Box_16.png",
+    "sha256": "8e5e746d8f2bff701fa91c675e4638ffe1186760a26ded5beff457e1e90a7060",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Check_Box_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8e5e746d8f2bff70.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Check_Box_Dark_16.png",
+    "sha256": "8e5e746d8f2bff701fa91c675e4638ffe1186760a26ded5beff457e1e90a7060",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Check_Box_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/d4a13cd9a709fedf.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Check_Dark_16.png",
+    "sha256": "d4a13cd9a709fedf999858800ca87dcea4398399fedf5a26fa9736b8403320eb",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Check_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/e8a804fbf41fb8dd.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Clean_16.png",
+    "sha256": "e8a804fbf41fb8ddd39e37d7d2dda09a2744923bd56d0f777330fcd66dba46ec",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Clean_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/e8a804fbf41fb8dd.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Clean_Dark_16.png",
+    "sha256": "e8a804fbf41fb8ddd39e37d7d2dda09a2744923bd56d0f777330fcd66dba46ec",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Clean_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/5571f6ae03841879.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Close.png",
+    "sha256": "5571f6ae03841879a21fa94dbad0631da3d94ef9d2faf21490829efa42322a40",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Close.svg"
+   },
+   {
+    "asset": "thinkboxresources/5571f6ae03841879.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Close2.png",
+    "sha256": "5571f6ae03841879a21fa94dbad0631da3d94ef9d2faf21490829efa42322a40",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Close2.svg"
+   },
+   {
+    "asset": "thinkboxresources/5571f6ae03841879.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Close2_Dark.png",
+    "sha256": "5571f6ae03841879a21fa94dbad0631da3d94ef9d2faf21490829efa42322a40",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Close2_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/5571f6ae03841879.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Close_16.png",
+    "sha256": "5571f6ae03841879a21fa94dbad0631da3d94ef9d2faf21490829efa42322a40",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Close_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/5571f6ae03841879.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Close_Dark_16.png",
+    "sha256": "5571f6ae03841879a21fa94dbad0631da3d94ef9d2faf21490829efa42322a40",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Close_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1092feec0c49fe97.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Cloud_16.png",
+    "sha256": "1092feec0c49fe97b8fce61e6ce426f7cd5b9a875f5866eb2e7463b0216f725d",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Cloud_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1092feec0c49fe97.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Cloud_Dark_16.png",
+    "sha256": "1092feec0c49fe97b8fce61e6ce426f7cd5b9a875f5866eb2e7463b0216f725d",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Cloud_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1aac14097707e7ef.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Cluster_16.png",
+    "sha256": "1aac14097707e7ef0cb8830ed578c5721f0529345dc7ee6dca8f698f745b671a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Cluster_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1aac14097707e7ef.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Cluster_Dark_16.png",
+    "sha256": "1aac14097707e7ef0cb8830ed578c5721f0529345dc7ee6dca8f698f745b671a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Cluster_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/3cdd38989019fb0e.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Collapse_16.png",
+    "sha256": "3cdd38989019fb0edb93b77b737675d9aab6eef074edcce7e2543b1c8b01bce0",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Collapse_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/3cdd38989019fb0e.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Collapse_Dark_16.png",
+    "sha256": "3cdd38989019fb0edb93b77b737675d9aab6eef074edcce7e2543b1c8b01bce0",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Collapse_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/d007d4ec2cdf1cac.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Copy_16.png",
+    "sha256": "d007d4ec2cdf1caca93fef2cb4346eea58a3447b859b3ac5e783055bc676ba4a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Copy_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/d007d4ec2cdf1cac.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Copy_Dark_16.png",
+    "sha256": "d007d4ec2cdf1caca93fef2cb4346eea58a3447b859b3ac5e783055bc676ba4a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Copy_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0addcbad01276b37.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Copy_Filters.png",
+    "sha256": "0addcbad01276b372813bbaa53839e618cf8c6ccab452b5f52e51a724bc6a474",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Copy_Filters.svg"
+   },
+   {
+    "asset": "thinkboxresources/854e54d06ffb5e78.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Cube_16.png",
+    "sha256": "854e54d06ffb5e78613f97280ec1066182fcdaa676d269cfa62eed1311e4f44e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Cube_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/854e54d06ffb5e78.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Cube_Dark_16.png",
+    "sha256": "854e54d06ffb5e78613f97280ec1066182fcdaa676d269cfa62eed1311e4f44e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Cube_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/a04d80a99aa19d35.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Cursor_16.png",
+    "sha256": "a04d80a99aa19d35bb0fcc7f53d9672b7d5895d7b5606e9f14e56352eb272708",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Cursor_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/a04d80a99aa19d35.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Cursor_Dark_16.png",
+    "sha256": "a04d80a99aa19d35bb0fcc7f53d9672b7d5895d7b5606e9f14e56352eb272708",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Cursor_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b4a5227be7f72a85.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Curved_Arrow_16.png",
+    "sha256": "b4a5227be7f72a85aa2563d944e867bec132d14d8f039ecdff66e14d66b9477e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Curved_Arrow_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b4a5227be7f72a85.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Curved_Arrow_Dark_16.png",
+    "sha256": "b4a5227be7f72a85aa2563d944e867bec132d14d8f039ecdff66e14d66b9477e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Curved_Arrow_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/462947a59bc193aa.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Cut_16.png",
+    "sha256": "462947a59bc193aaf370c9f9fbc37f394be41dfeffab238866770fcb85c77c0e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Cut_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/462947a59bc193aa.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Cut_Dark_16.png",
+    "sha256": "462947a59bc193aaf370c9f9fbc37f394be41dfeffab238866770fcb85c77c0e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Cut_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/042d5dfbafab30ac.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Data_Edit_16.png",
+    "sha256": "042d5dfbafab30ac482dc7a989d370c4e75afd27494a00eb6e17322cb38c63c4",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Data_Edit_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/042d5dfbafab30ac.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Data_Edit_Dark_16.png",
+    "sha256": "042d5dfbafab30ac482dc7a989d370c4e75afd27494a00eb6e17322cb38c63c4",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Data_Edit_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b119204b2d8c86e5.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Data_Settings_16.png",
+    "sha256": "b119204b2d8c86e532a5acd1f882e0240e3a8f3a0400d88006af102c37f27348",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Data_Settings_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b119204b2d8c86e5.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Data_Settings_Dark_16.png",
+    "sha256": "b119204b2d8c86e532a5acd1f882e0240e3a8f3a0400d88006af102c37f27348",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Data_Settings_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/e5cbe0857cce0c69.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Desktop_16.png",
+    "sha256": "e5cbe0857cce0c691be528d480f089445ab88bdc1bfdf511429d871306ea1c0a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Desktop_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/e5cbe0857cce0c69.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Desktop_Dark_16.png",
+    "sha256": "e5cbe0857cce0c691be528d480f089445ab88bdc1bfdf511429d871306ea1c0a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Desktop_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/49fca5098dddd35f.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Details_View_16.png",
+    "sha256": "49fca5098dddd35fb010ce37f48c9c09cc8701b2496d8da1cbd4cee00cde388f",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Details_View_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/49fca5098dddd35f.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Details_View_Dark_16.png",
+    "sha256": "49fca5098dddd35fb010ce37f48c9c09cc8701b2496d8da1cbd4cee00cde388f",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Details_View_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8528701c19731a04.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Disable_16.png",
+    "sha256": "8528701c19731a0405c757d28109e553c89f9c204512e57930155d515506a784",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Disable_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8528701c19731a04.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Disable_Dark_16.png",
+    "sha256": "8528701c19731a0405c757d28109e553c89f9c204512e57930155d515506a784",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Disable_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/bfcf7e0c6f02c5bc.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Dock2.png",
+    "sha256": "bfcf7e0c6f02c5bccdbcfa30ba091ccb3c6bdc0d18e16c7872885a1444f769ae",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Dock2.svg"
+   },
+   {
+    "asset": "thinkboxresources/bfcf7e0c6f02c5bc.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Dock2_Dark.png",
+    "sha256": "bfcf7e0c6f02c5bccdbcfa30ba091ccb3c6bdc0d18e16c7872885a1444f769ae",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Dock2_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/bfcf7e0c6f02c5bc.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Dock_16.png",
+    "sha256": "bfcf7e0c6f02c5bccdbcfa30ba091ccb3c6bdc0d18e16c7872885a1444f769ae",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Dock_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/7e802811b2c28f33.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Documents_16.png",
+    "sha256": "7e802811b2c28f3389a901b99b04d0623256fd316f13c2bc9e9bd7b418ec7c7e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Documents_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/7e802811b2c28f33.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Documents_Dark_16.png",
+    "sha256": "7e802811b2c28f3389a901b99b04d0623256fd316f13c2bc9e9bd7b418ec7c7e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Documents_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/92c34f3a6a4273de.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Download_16.png",
+    "sha256": "92c34f3a6a4273dea7effe96e37afdd44e725c57ef55d644ce2b76bafa09a0e3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Download_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/92c34f3a6a4273de.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Download_Dark_16.png",
+    "sha256": "92c34f3a6a4273dea7effe96e37afdd44e725c57ef55d644ce2b76bafa09a0e3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Download_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/3f459cfb49c65bb0.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Edit.png",
+    "sha256": "3f459cfb49c65bb0a4898bc6ce8ee03252129cf3e456bb6f50c85fbcdd27be6e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Edit.svg"
+   },
+   {
+    "asset": "thinkboxresources/b119204b2d8c86e5.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Edit_Widget.png",
+    "sha256": "b119204b2d8c86e532a5acd1f882e0240e3a8f3a0400d88006af102c37f27348",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Edit_Widget.svg"
+   },
+   {
+    "asset": "thinkboxresources/0c083d2b684382c7.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Elided_16.png",
+    "sha256": "0c083d2b684382c7a2cbc4f547f1e080a8bef0897a2f39c44f6cbf79dbb29422",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Elided_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0c083d2b684382c7.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Elided_Dark_16.png",
+    "sha256": "0c083d2b684382c7a2cbc4f547f1e080a8bef0897a2f39c44f6cbf79dbb29422",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Elided_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1780e51145878936.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Expand_16.png",
+    "sha256": "1780e51145878936b4408b05c9389ec36ccfa1713340db25802c7b028f7f62f4",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Expand_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/7ab4e61d3cf7c69f.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Expand_Collapse_16.png",
+    "sha256": "7ab4e61d3cf7c69f1e5e88b0587d163c1bf27ebd885a3aeb0d91e4afb326ce9c",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Expand_Collapse_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/7ab4e61d3cf7c69f.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Expand_Collapse_Dark_16.png",
+    "sha256": "7ab4e61d3cf7c69f1e5e88b0587d163c1bf27ebd885a3aeb0d91e4afb326ce9c",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Expand_Collapse_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1780e51145878936.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Expand_Dark_16.png",
+    "sha256": "1780e51145878936b4408b05c9389ec36ccfa1713340db25802c7b028f7f62f4",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Expand_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/47c59ff002d703f2.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Export_16.png",
+    "sha256": "47c59ff002d703f2f1d450c0c70c0bcba03c92a64d544a870a1bfbcd04773abf",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Export_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/47c59ff002d703f2.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Export_Dark_16.png",
+    "sha256": "47c59ff002d703f2f1d450c0c70c0bcba03c92a64d544a870a1bfbcd04773abf",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Export_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/7e802811b2c28f33.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Files_16.png",
+    "sha256": "7e802811b2c28f3389a901b99b04d0623256fd316f13c2bc9e9bd7b418ec7c7e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Files_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/7e802811b2c28f33.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Files_Dark_16.png",
+    "sha256": "7e802811b2c28f3389a901b99b04d0623256fd316f13c2bc9e9bd7b418ec7c7e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Files_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/3a2f4312819920f1.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Film_16.png",
+    "sha256": "3a2f4312819920f12de66a0e6e85db4080c03f421c4a88626568f78bd5fe9ed8",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Film_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/3a2f4312819920f1.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Film_Dark_16.png",
+    "sha256": "3a2f4312819920f12de66a0e6e85db4080c03f421c4a88626568f78bd5fe9ed8",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Film_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/4b3bda5593381ef6.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_16.png",
+    "sha256": "4b3bda5593381ef6c5dad8d726b1d14254eaa69fd5dc00ffa31c7c07c534fe9f",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/4b3bda5593381ef6.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Dark_16.png",
+    "sha256": "4b3bda5593381ef6c5dad8d726b1d14254eaa69fd5dc00ffa31c7c07c534fe9f",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/4b3bda5593381ef6.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Edit_16.png",
+    "sha256": "4b3bda5593381ef6c5dad8d726b1d14254eaa69fd5dc00ffa31c7c07c534fe9f",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Edit_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/4b3bda5593381ef6.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Edit_Dark_16.png",
+    "sha256": "4b3bda5593381ef6c5dad8d726b1d14254eaa69fd5dc00ffa31c7c07c534fe9f",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Edit_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0addcbad01276b37.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Preference_16.png",
+    "sha256": "0addcbad01276b372813bbaa53839e618cf8c6ccab452b5f52e51a724bc6a474",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Preference_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0addcbad01276b37.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Special_16.png",
+    "sha256": "0addcbad01276b372813bbaa53839e618cf8c6ccab452b5f52e51a724bc6a474",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Special_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0addcbad01276b37.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Special_Dark_16.png",
+    "sha256": "0addcbad01276b372813bbaa53839e618cf8c6ccab452b5f52e51a724bc6a474",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Filter_Special_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0c452930270c75a9.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Find.png",
+    "sha256": "0c452930270c75a9e4246587b599b9c019ee708e6bc118b152c25ab5772d43ca",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Find.svg"
+   },
+   {
+    "asset": "thinkboxresources/f71755676792940d.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Flash_16.png",
+    "sha256": "f71755676792940da5ea7882a4ecf54070d1f22b35b10aee46d6c12e77a5d6a9",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Flash_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/f71755676792940d.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Flash_Dark_16.png",
+    "sha256": "f71755676792940da5ea7882a4ecf54070d1f22b35b10aee46d6c12e77a5d6a9",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Flash_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/bca5b9cacc4c71d0.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Folder_16.png",
+    "sha256": "bca5b9cacc4c71d0f63cc1690c56d1a4e92f2bdaa7d2bdd94793e54809167150",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Folder_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/bca5b9cacc4c71d0.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Folder_Dark_16.png",
+    "sha256": "bca5b9cacc4c71d0f63cc1690c56d1a4e92f2bdaa7d2bdd94793e54809167150",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Folder_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b4e923335c234933.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Garbage_16.png",
+    "sha256": "b4e923335c2349338d7af0abd33747c4927d4264fb6ab834e635b0334edbf52a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Garbage_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b4e923335c234933.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Garbage_Dark_16.png",
+    "sha256": "b4e923335c2349338d7af0abd33747c4927d4264fb6ab834e635b0334edbf52a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Garbage_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/a59c432a8410c4da.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Garbage_Open_16.png",
+    "sha256": "a59c432a8410c4daf76a469e700afd50eaf6d2a2c8d007e74febc2a703dca855",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Garbage_Open_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/a59c432a8410c4da.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Garbage_Open_Dark_16.png",
+    "sha256": "a59c432a8410c4daf76a469e700afd50eaf6d2a2c8d007e74febc2a703dca855",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Garbage_Open_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/2cff4974ed6735b3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Graph.png",
+    "sha256": "2cff4974ed6735b396a7d2621ef16e1ddac2a7dc5decf29eb60940302e677485",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Graph.svg"
+   },
+   {
+    "asset": "thinkboxresources/bcac036983b63010.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Heart_16.png",
+    "sha256": "bcac036983b63010da85ca334d6b8f6d9f4ea0e0e780e59a6156e63b61c7f423",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Heart_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/bcac036983b63010.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Heart_Dark_16.png",
+    "sha256": "bcac036983b63010da85ca334d6b8f6d9f4ea0e0e780e59a6156e63b61c7f423",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Heart_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1c46ab8a3a756267.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Help_16.png",
+    "sha256": "1c46ab8a3a756267c927c91dae08788415a061b7da9c7a8ed99fe4818f60b41a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Help_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1c46ab8a3a756267.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Help_Dark_16.png",
+    "sha256": "1c46ab8a3a756267c927c91dae08788415a061b7da9c7a8ed99fe4818f60b41a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Help_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/2f2afc747ee4959f.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/History_16.png",
+    "sha256": "2f2afc747ee4959f2bada0ffa3151f018752c2bbff3e8a16cfb8f8ed0dbe822b",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/History_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/2f2afc747ee4959f.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/History_Dark_16.png",
+    "sha256": "2f2afc747ee4959f2bada0ffa3151f018752c2bbff3e8a16cfb8f8ed0dbe822b",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/History_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/cdfd0a95ab2e4639.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Horizontal_Split_16.png",
+    "sha256": "cdfd0a95ab2e4639f2ef43735e904265bb8486e464943fc250f1c0c9816c15fd",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Horizontal_Split_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/cdfd0a95ab2e4639.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Horizontal_Split_Dark_16.png",
+    "sha256": "cdfd0a95ab2e4639f2ef43735e904265bb8486e464943fc250f1c0c9816c15fd",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Horizontal_Split_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/92c34f3a6a4273de.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Import_16.png",
+    "sha256": "92c34f3a6a4273dea7effe96e37afdd44e725c57ef55d644ce2b76bafa09a0e3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Import_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/92c34f3a6a4273de.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Import_Dark_16.png",
+    "sha256": "92c34f3a6a4273dea7effe96e37afdd44e725c57ef55d644ce2b76bafa09a0e3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Import_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/7371b941342e1f85.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Information_16.png",
+    "sha256": "7371b941342e1f85959aa5e031d8e082ac9f10f22fd59ac939633a9bbfc91964",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Information_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/7371b941342e1f85.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Information_Dark_16.png",
+    "sha256": "7371b941342e1f85959aa5e031d8e082ac9f10f22fd59ac939633a9bbfc91964",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Information_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/e16f51ca94eeff3c.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Ink_Quill_16.png",
+    "sha256": "e16f51ca94eeff3c6aeaa6a412afe4224e8e3ea53c1e1ca2fb5a71714bf4010c",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Ink_Quill_16.png"
+   },
+   {
+    "asset": "thinkboxresources/e16f51ca94eeff3c.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Ink_Quill_Dark_16.png",
+    "sha256": "e16f51ca94eeff3c6aeaa6a412afe4224e8e3ea53c1e1ca2fb5a71714bf4010c",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Ink_Quill_Dark_16.png"
+   },
+   {
+    "asset": "thinkboxresources/cd454bc433f1ef43.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Lock.png",
+    "sha256": "cd454bc433f1ef431b4af3c9cfcae2b5347899e4703fc3366d5a75ccf21e1eef",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Lock.svg"
+   },
+   {
+    "asset": "thinkboxresources/cd454bc433f1ef43.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Lock_16.png",
+    "sha256": "cd454bc433f1ef431b4af3c9cfcae2b5347899e4703fc3366d5a75ccf21e1eef",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Lock_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/cd454bc433f1ef43.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Lock_Dark.png",
+    "sha256": "cd454bc433f1ef431b4af3c9cfcae2b5347899e4703fc3366d5a75ccf21e1eef",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Lock_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/cd454bc433f1ef43.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Lock_Dark_16.png",
+    "sha256": "cd454bc433f1ef431b4af3c9cfcae2b5347899e4703fc3366d5a75ccf21e1eef",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Lock_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/7fed3b653a1e1228.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Login_16.png",
+    "sha256": "7fed3b653a1e1228263e39b5cc63e8d3f42e73ff130dee7e86bb65e4622588d5",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Login_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/7fed3b653a1e1228.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Login_Dark_16.png",
+    "sha256": "7fed3b653a1e1228263e39b5cc63e8d3f42e73ff130dee7e86bb65e4622588d5",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Login_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0121c82843bb0d2b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Mail_16.png",
+    "sha256": "0121c82843bb0d2bd7764dc1e70c386fbeb3aaa04780ed76b343e72a94a3fd4c",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Mail_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0121c82843bb0d2b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Mail_Dark_16.png",
+    "sha256": "0121c82843bb0d2bd7764dc1e70c386fbeb3aaa04780ed76b343e72a94a3fd4c",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Mail_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/98a758cc8e88c9ea.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_16.png",
+    "sha256": "98a758cc8e88c9ea8a389915d53191ec0e4924daeb7073ffb5037beb5edcc629",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/98a758cc8e88c9ea.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_24.png",
+    "sha256": "98a758cc8e88c9ea8a389915d53191ec0e4924daeb7073ffb5037beb5edcc629",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_24.svg"
+   },
+   {
+    "asset": "thinkboxresources/98a758cc8e88c9ea.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_32.png",
+    "sha256": "98a758cc8e88c9ea8a389915d53191ec0e4924daeb7073ffb5037beb5edcc629",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_32.svg"
+   },
+   {
+    "asset": "thinkboxresources/98a758cc8e88c9ea.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_Dark_16.png",
+    "sha256": "98a758cc8e88c9ea8a389915d53191ec0e4924daeb7073ffb5037beb5edcc629",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/98a758cc8e88c9ea.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_Dark_24.png",
+    "sha256": "98a758cc8e88c9ea8a389915d53191ec0e4924daeb7073ffb5037beb5edcc629",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_Dark_24.svg"
+   },
+   {
+    "asset": "thinkboxresources/98a758cc8e88c9ea.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_Dark_32.png",
+    "sha256": "98a758cc8e88c9ea8a389915d53191ec0e4924daeb7073ffb5037beb5edcc629",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Message_Dark_32.svg"
+   },
+   {
+    "asset": "thinkboxresources/daf312318d6f2b99.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Mini_Map_16.png",
+    "sha256": "daf312318d6f2b990d582d48c7dab3c387f4a4dd847fe7110502f07f77153c68",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Mini_Map_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/daf312318d6f2b99.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Mini_Map_Dark_16.png",
+    "sha256": "daf312318d6f2b990d582d48c7dab3c387f4a4dd847fe7110502f07f77153c68",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Mini_Map_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b9a7842182f9f367.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Minus.png",
+    "sha256": "b9a7842182f9f3670be8fba2eaab0c443a6a96d8d848f742eaa5ebfdde6e3adc",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Minus.svg"
+   },
+   {
+    "asset": "thinkboxresources/6cd8a90a17c3f604.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Minus2.png",
+    "sha256": "6cd8a90a17c3f6049c75ba094febdea807531d6b7eb45c9347e9e0955869c545",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Minus2.svg"
+   },
+   {
+    "asset": "thinkboxresources/6cd8a90a17c3f604.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Minus2_Dark.png",
+    "sha256": "6cd8a90a17c3f6049c75ba094febdea807531d6b7eb45c9347e9e0955869c545",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Minus2_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/b9a7842182f9f367.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Minus_16.png",
+    "sha256": "b9a7842182f9f3670be8fba2eaab0c443a6a96d8d848f742eaa5ebfdde6e3adc",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Minus_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b9a7842182f9f367.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Minus_Dark_16.png",
+    "sha256": "b9a7842182f9f3670be8fba2eaab0c443a6a96d8d848f742eaa5ebfdde6e3adc",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Minus_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/757b5f606f4a19a1.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Network_16.png",
+    "sha256": "757b5f606f4a19a18d9de29408ebcbecd5fa81a8e909d8accf3ff54801eb1d90",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Network_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/757b5f606f4a19a1.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Network_Dark_16.png",
+    "sha256": "757b5f606f4a19a18d9de29408ebcbecd5fa81a8e909d8accf3ff54801eb1d90",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Network_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/9b5673b5507fde31.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Node_16.png",
+    "sha256": "9b5673b5507fde31a5116379848d6704e073ecc53c9a4f79cc0149015072919d",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Node_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/9b5673b5507fde31.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Node_Dark_16.png",
+    "sha256": "9b5673b5507fde31a5116379848d6704e073ecc53c9a4f79cc0149015072919d",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Node_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/2c829c8ce70e8835.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Online_16.png",
+    "sha256": "2c829c8ce70e8835cf0f4d29a6064984441c9ce72aeaba1f4829bc82ddde9735",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Online_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/83e4895633fccb00.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Open.png",
+    "sha256": "83e4895633fccb003f98c54be21d7bacf0a79cdeaaa2a3c6e85c7d98c2051649",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Open.svg"
+   },
+   {
+    "asset": "thinkboxresources/83e4895633fccb00.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Open_16.png",
+    "sha256": "83e4895633fccb003f98c54be21d7bacf0a79cdeaaa2a3c6e85c7d98c2051649",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Open_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/83e4895633fccb00.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Open_Dark_16.png",
+    "sha256": "83e4895633fccb003f98c54be21d7bacf0a79cdeaaa2a3c6e85c7d98c2051649",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Open_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/13b4b50751b8b41b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Panel.png",
+    "sha256": "13b4b50751b8b41b1874daba7b702e8aa1d220f30a06c46f758d17a7273d21c6",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Panel.svg"
+   },
+   {
+    "asset": "thinkboxresources/210cd236fb3d32bb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Pause.png",
+    "sha256": "210cd236fb3d32bb6c07d3f5d067d16051025c19e5656fc45499c7d21a5fbe6a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Pause.svg"
+   },
+   {
+    "asset": "thinkboxresources/210cd236fb3d32bb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Pause_16.png",
+    "sha256": "210cd236fb3d32bb6c07d3f5d067d16051025c19e5656fc45499c7d21a5fbe6a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Pause_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/210cd236fb3d32bb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Pause_Dark_16.png",
+    "sha256": "210cd236fb3d32bb6c07d3f5d067d16051025c19e5656fc45499c7d21a5fbe6a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Pause_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/5d8803a0d3d09493.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Picture_16.png",
+    "sha256": "5d8803a0d3d0949398516ad1f865dc9e51e4c363b148eb308c86c3bb0de85cbe",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Picture_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/5d8803a0d3d09493.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Picture_Dark_16.png",
+    "sha256": "5d8803a0d3d0949398516ad1f865dc9e51e4c363b148eb308c86c3bb0de85cbe",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Picture_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/c451d979bc6da7f9.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Pie_16.png",
+    "sha256": "c451d979bc6da7f959c28c9a739efcab1aebf503d67dc09ef45927b7ad3ed96e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Pie_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/c451d979bc6da7f9.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Pie_Dark_16.png",
+    "sha256": "c451d979bc6da7f959c28c9a739efcab1aebf503d67dc09ef45927b7ad3ed96e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Pie_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/9e4e5d172eae1294.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Pin.png",
+    "sha256": "9e4e5d172eae1294f74e26b052802c11e577cb84022740ddf3ede623e2cce601",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Pin.svg"
+   },
+   {
+    "asset": "thinkboxresources/9e4e5d172eae1294.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Pin_16.png",
+    "sha256": "9e4e5d172eae1294f74e26b052802c11e577cb84022740ddf3ede623e2cce601",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Pin_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/9e4e5d172eae1294.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Pin_Dark_16.png",
+    "sha256": "9e4e5d172eae1294f74e26b052802c11e577cb84022740ddf3ede623e2cce601",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Pin_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/de1cb9eb89794aed.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Play_16.png",
+    "sha256": "de1cb9eb89794aede7ee2637195ce60c5cda2017182c0f47a18b07d9dd243635",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Play_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/de1cb9eb89794aed.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Play_Dark_16.png",
+    "sha256": "de1cb9eb89794aede7ee2637195ce60c5cda2017182c0f47a18b07d9dd243635",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Play_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/9244db0ac39096f2.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Plus.png",
+    "sha256": "9244db0ac39096f25b8012e0981a219028974435861ba689c0d01045dad5cb7b",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Plus.svg"
+   },
+   {
+    "asset": "thinkboxresources/7440e279c8c97acb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Plus2.png",
+    "sha256": "7440e279c8c97acb2a06dad4d11f83ebf54304b194966d98f3187e4bf199cc37",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Plus2.svg"
+   },
+   {
+    "asset": "thinkboxresources/7440e279c8c97acb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Plus2_Dark.png",
+    "sha256": "7440e279c8c97acb2a06dad4d11f83ebf54304b194966d98f3187e4bf199cc37",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Plus2_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/9244db0ac39096f2.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Plus_16.png",
+    "sha256": "9244db0ac39096f25b8012e0981a219028974435861ba689c0d01045dad5cb7b",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Plus_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/9244db0ac39096f2.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Plus_Dark_16.png",
+    "sha256": "9244db0ac39096f25b8012e0981a219028974435861ba689c0d01045dad5cb7b",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Plus_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8342b2dc980961b5.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Power_16.png",
+    "sha256": "8342b2dc980961b58acaa6dc45317253378629ebfcf06d3651c7e92cc2d045cc",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Power_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8342b2dc980961b5.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Power_Dark_16.png",
+    "sha256": "8342b2dc980961b58acaa6dc45317253378629ebfcf06d3651c7e92cc2d045cc",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Power_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b119204b2d8c86e5.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Properties_16.png",
+    "sha256": "b119204b2d8c86e532a5acd1f882e0240e3a8f3a0400d88006af102c37f27348",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Properties_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/cec528e3f5762cbc.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Pylon_16.png",
+    "sha256": "cec528e3f5762cbcdb6a842c1d96a8734cbb210769febb1a21e1afa26dc99fcb",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Pylon_16.png"
+   },
+   {
+    "asset": "thinkboxresources/cec528e3f5762cbc.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Pylon_Dark_16.png",
+    "sha256": "cec528e3f5762cbcdb6a842c1d96a8734cbb210769febb1a21e1afa26dc99fcb",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Pylon_Dark_16.png"
+   },
+   {
+    "asset": "thinkboxresources/8a0bc412b19345a7.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Rect_Selection_16.png",
+    "sha256": "8a0bc412b19345a7eeaa3a4812f91e3137ba462c937555c669b3732d63d525d3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Rect_Selection_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/da018892e64a8d1e.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Recycle_16.png",
+    "sha256": "da018892e64a8d1e5954524573da0b7d44fe58208f5576d4fa95c5b3b0f48247",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Recycle_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/da018892e64a8d1e.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Recycle_Dark_16.png",
+    "sha256": "da018892e64a8d1e5954524573da0b7d44fe58208f5576d4fa95c5b3b0f48247",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Recycle_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/2888c1ccb1d205c3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Redo_16.png",
+    "sha256": "2888c1ccb1d205c35e9b330f109eda44c347b2d41e0bb686db93560b4bd5cd96",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Redo_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/2888c1ccb1d205c3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Redo_Dark_16.png",
+    "sha256": "2888c1ccb1d205c35e9b330f109eda44c347b2d41e0bb686db93560b4bd5cd96",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Redo_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/f321afc5530dfcc0.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Refresh.png",
+    "sha256": "f321afc5530dfcc04e49421420aa7c13fbf3bc5f8ff76dc5d70c1c3d83954113",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Refresh.svg"
+   },
+   {
+    "asset": "thinkboxresources/f321afc5530dfcc0.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Refresh_16.png",
+    "sha256": "f321afc5530dfcc04e49421420aa7c13fbf3bc5f8ff76dc5d70c1c3d83954113",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Refresh_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/f321afc5530dfcc0.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Refresh_Dark.png",
+    "sha256": "f321afc5530dfcc04e49421420aa7c13fbf3bc5f8ff76dc5d70c1c3d83954113",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Refresh_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/f321afc5530dfcc0.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Refresh_Dark_16.png",
+    "sha256": "f321afc5530dfcc04e49421420aa7c13fbf3bc5f8ff76dc5d70c1c3d83954113",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Refresh_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/433a1d780db8d155.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Region_16.png",
+    "sha256": "433a1d780db8d15546e0797aa25bb4f6df78027a91ffd4ac7132bfdb776deb36",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Region_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/433a1d780db8d155.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Region_Dark_16.png",
+    "sha256": "433a1d780db8d15546e0797aa25bb4f6df78027a91ffd4ac7132bfdb776deb36",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Region_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/19341c240f0001cb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Reload_16.png",
+    "sha256": "19341c240f0001cb74d324f883f685c9581f047a96482ac67cdea86941d19cea",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Reload_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/19341c240f0001cb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Reload_Dark_16.png",
+    "sha256": "19341c240f0001cb74d324f883f685c9581f047a96482ac67cdea86941d19cea",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Reload_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/38985c9e4493895a.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Remote_16.png",
+    "sha256": "38985c9e4493895acc6fce17fe8a93c82988464d98829265d51c95b02db0b483",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Remote_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/38985c9e4493895a.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Remote_Dark_16.png",
+    "sha256": "38985c9e4493895acc6fce17fe8a93c82988464d98829265d51c95b02db0b483",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Remote_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8320509a5a5b48fb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Repair_16.png",
+    "sha256": "8320509a5a5b48fb706f62b3b301096288b8d516afa1eff9bf15f9854bf3e30e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Repair_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8320509a5a5b48fb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Repair_Dark_16.png",
+    "sha256": "8320509a5a5b48fb706f62b3b301096288b8d516afa1eff9bf15f9854bf3e30e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Repair_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/5d22871e86a1472b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Row_16.png",
+    "sha256": "5d22871e86a1472bdf9b61a61248337c982478b9c7e473d5535a3236b5a10d19",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Row_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/5d22871e86a1472b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Row_Dark_16.png",
+    "sha256": "5d22871e86a1472bdf9b61a61248337c982478b9c7e473d5535a3236b5a10d19",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Row_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/41bf63e5391d9725.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Save.png",
+    "sha256": "41bf63e5391d97251230667615e79ef42e894e64519de96c4ab1d4a58cf922a8",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Save.svg"
+   },
+   {
+    "asset": "thinkboxresources/41bf63e5391d9725.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Save_16.png",
+    "sha256": "41bf63e5391d97251230667615e79ef42e894e64519de96c4ab1d4a58cf922a8",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Save_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8d200fd66883d4b6.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Save_All_16.png",
+    "sha256": "8d200fd66883d4b66dbcb89facb7f1863850f0b9f7b7f9c6d4d8f8cc6c2e3a5d",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Save_All_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8d200fd66883d4b6.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Save_All_Dark_16.png",
+    "sha256": "8d200fd66883d4b66dbcb89facb7f1863850f0b9f7b7f9c6d4d8f8cc6c2e3a5d",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Save_All_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/41bf63e5391d9725.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Save_Dark_16.png",
+    "sha256": "41bf63e5391d97251230667615e79ef42e894e64519de96c4ab1d4a58cf922a8",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Save_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/5117beb98427d1e2.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Script_16.png",
+    "sha256": "5117beb98427d1e29b72c53b73c47f7a9dc0c28ab15f15dd7edba29aaaa9380c",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Script_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/5117beb98427d1e2.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Script_Dark_16.png",
+    "sha256": "5117beb98427d1e29b72c53b73c47f7a9dc0c28ab15f15dd7edba29aaaa9380c",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Script_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0c452930270c75a9.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Search_16.png",
+    "sha256": "0c452930270c75a9e4246587b599b9c019ee708e6bc118b152c25ab5772d43ca",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Search_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0c452930270c75a9.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Search_Dark_16.png",
+    "sha256": "0c452930270c75a9e4246587b599b9c019ee708e6bc118b152c25ab5772d43ca",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Search_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/ac7c2b09e807111c.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Select_All_16.png",
+    "sha256": "ac7c2b09e807111c619634c36b6085b7f3802d1c194cfdac0f45219cd425a498",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Select_All_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/ac7c2b09e807111c.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Select_All_Dark_16.png",
+    "sha256": "ac7c2b09e807111c619634c36b6085b7f3802d1c194cfdac0f45219cd425a498",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Select_All_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8a0bc412b19345a7.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Selection_16.png",
+    "sha256": "8a0bc412b19345a7eeaa3a4812f91e3137ba462c937555c669b3732d63d525d3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Selection_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/aff3fa4b95cfe6f1.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Selection_Modes_16.png",
+    "sha256": "aff3fa4b95cfe6f17424f6bfe4b64e47efcceb44c0adcf371018e7794adbfb37",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Selection_Modes_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/aff3fa4b95cfe6f1.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Selection_Modes_Dark_16.png",
+    "sha256": "aff3fa4b95cfe6f17424f6bfe4b64e47efcceb44c0adcf371018e7794adbfb37",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Selection_Modes_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/cdcae3276df4abfc.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Server.png",
+    "sha256": "cdcae3276df4abfc47a77998c98f3bae75e1ebb2ebf528747c333ed0a17f06e1",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Server.svg"
+   },
+   {
+    "asset": "thinkboxresources/cdcae3276df4abfc.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_16.png",
+    "sha256": "cdcae3276df4abfc47a77998c98f3bae75e1ebb2ebf528747c333ed0a17f06e1",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/cdcae3276df4abfc.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Dark.png",
+    "sha256": "cdcae3276df4abfc47a77998c98f3bae75e1ebb2ebf528747c333ed0a17f06e1",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/cdcae3276df4abfc.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Dark_16.png",
+    "sha256": "cdcae3276df4abfc47a77998c98f3bae75e1ebb2ebf528747c333ed0a17f06e1",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/9de50a3b39caa2ef.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Setting.png",
+    "sha256": "9de50a3b39caa2ef1b322b50b2a4ba4bc1b6e117c9aaa9859255986282bf6cad",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Setting.png"
+   },
+   {
+    "asset": "thinkboxresources/9de50a3b39caa2ef.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Setting_16.png",
+    "sha256": "9de50a3b39caa2ef1b322b50b2a4ba4bc1b6e117c9aaa9859255986282bf6cad",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Setting_16.png"
+   },
+   {
+    "asset": "thinkboxresources/9de50a3b39caa2ef.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Setting_Dark.png",
+    "sha256": "9de50a3b39caa2ef1b322b50b2a4ba4bc1b6e117c9aaa9859255986282bf6cad",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Setting_Dark.png"
+   },
+   {
+    "asset": "thinkboxresources/9de50a3b39caa2ef.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Setting_Dark_16.png",
+    "sha256": "9de50a3b39caa2ef1b322b50b2a4ba4bc1b6e117c9aaa9859255986282bf6cad",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Server_Setting_Dark_16.png"
+   },
+   {
+    "asset": "thinkboxresources/b7c6b714a5187830.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Setting.png",
+    "sha256": "b7c6b714a5187830ef6c5ec8034864d570fe58b7e0965a68c51a8a535a818966",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Setting.svg"
+   },
+   {
+    "asset": "thinkboxresources/b7c6b714a5187830.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Setting_16.png",
+    "sha256": "b7c6b714a5187830ef6c5ec8034864d570fe58b7e0965a68c51a8a535a818966",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Setting_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b7c6b714a5187830.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Setting_Dark.png",
+    "sha256": "b7c6b714a5187830ef6c5ec8034864d570fe58b7e0965a68c51a8a535a818966",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Setting_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/b7c6b714a5187830.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Setting_Dark_16.png",
+    "sha256": "b7c6b714a5187830ef6c5ec8034864d570fe58b7e0965a68c51a8a535a818966",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Setting_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/b7c6b714a5187830.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Settings_16.png",
+    "sha256": "b7c6b714a5187830ef6c5ec8034864d570fe58b7e0965a68c51a8a535a818966",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Settings_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/16265e265d49a8c3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Shield_User_16.png",
+    "sha256": "16265e265d49a8c39d69376e8cc5f55a542592a5b7fc6f126692f18a9856651f",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Shield_User_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/16265e265d49a8c3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Shield_User_Dark_16.png",
+    "sha256": "16265e265d49a8c39d69376e8cc5f55a542592a5b7fc6f126692f18a9856651f",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Shield_User_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/a6940956b717059f.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Shuffle_16.png",
+    "sha256": "a6940956b717059f770b1679d936205c7addb0250f9b418516ae65efc88ec4bf",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Shuffle_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/02c94bdfa436a2f1.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Sort_Arrow_Asc_16.png",
+    "sha256": "02c94bdfa436a2f1b347fdabfb400ea4c2ee1bf7392f7ae4e3ae777e1c15190e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Sort_Arrow_Asc_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/02c94bdfa436a2f1.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Sort_Arrow_Asc_Dark_16.png",
+    "sha256": "02c94bdfa436a2f1b347fdabfb400ea4c2ee1bf7392f7ae4e3ae777e1c15190e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Sort_Arrow_Asc_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/3ce75f58192b5258.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Sort_Arrow_Desc_16.png",
+    "sha256": "3ce75f58192b5258a93be081108d1f9a587c0f2ee0c59ce34a9949b653093cd3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Sort_Arrow_Desc_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/3ce75f58192b5258.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Sort_Arrow_Desc_Dark_16.png",
+    "sha256": "3ce75f58192b5258a93be081108d1f9a587c0f2ee0c59ce34a9949b653093cd3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Sort_Arrow_Desc_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1810963b28d552f2.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Sorting_16.png",
+    "sha256": "1810963b28d552f2e06cd26e39801e553c1f14b054ab6e301b8b429df1ce60c9",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Sorting_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1810963b28d552f2.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Sorting_Dark_16.png",
+    "sha256": "1810963b28d552f2e06cd26e39801e553c1f14b054ab6e301b8b429df1ce60c9",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Sorting_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/5ad57d31df558b3b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Statistics_16.png",
+    "sha256": "5ad57d31df558b3b21e016c4deb36320d306176993145d00f1a5db4ed5183828",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Statistics_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/5ad57d31df558b3b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Statistics_Dark_16.png",
+    "sha256": "5ad57d31df558b3b21e016c4deb36320d306176993145d00f1a5db4ed5183828",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Statistics_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/d4a2880e7b3c0d2f.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Stop_16.png",
+    "sha256": "d4a2880e7b3c0d2f7f7fb2cf36032605bf7033eef5fdeea54af9ca9d0cc54a6e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Stop_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/d4a2880e7b3c0d2f.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Stop_Dark_16.png",
+    "sha256": "d4a2880e7b3c0d2f7f7fb2cf36032605bf7033eef5fdeea54af9ca9d0cc54a6e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Stop_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/afbbf064ed6c34f9.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Telephone_16.png",
+    "sha256": "afbbf064ed6c34f97541275f9665489870a092dfc014854c8537f4856a2ca02a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Telephone_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/afbbf064ed6c34f9.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Telephone_Dark_16.png",
+    "sha256": "afbbf064ed6c34f97541275f9665489870a092dfc014854c8537f4856a2ca02a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Telephone_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1aac14097707e7ef.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Tile_View_16.png",
+    "sha256": "1aac14097707e7ef0cb8830ed578c5721f0529345dc7ee6dca8f698f745b671a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Tile_View_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0df0e6b192b15e68.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Toolbar_16.png",
+    "sha256": "0df0e6b192b15e6889ea6b74a681a1b6d7a9d86e347c233da9a92bd97ca01ca8",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Toolbar_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0df0e6b192b15e68.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Toolbar_Dark_16.png",
+    "sha256": "0df0e6b192b15e6889ea6b74a681a1b6d7a9d86e347c233da9a92bd97ca01ca8",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Toolbar_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8320509a5a5b48fb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Toolbox_16.png",
+    "sha256": "8320509a5a5b48fb706f62b3b301096288b8d516afa1eff9bf15f9854bf3e30e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Toolbox_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/8320509a5a5b48fb.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Toolbox_Dark_16.png",
+    "sha256": "8320509a5a5b48fb706f62b3b301096288b8d516afa1eff9bf15f9854bf3e30e",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Toolbox_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0c083d2b684382c7.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Triangle_Dots_16.png",
+    "sha256": "0c083d2b684382c7a2cbc4f547f1e080a8bef0897a2f39c44f6cbf79dbb29422",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Triangle_Dots_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0c083d2b684382c7.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Triangle_Dots_Dark_16.png",
+    "sha256": "0c083d2b684382c7a2cbc4f547f1e080a8bef0897a2f39c44f6cbf79dbb29422",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Triangle_Dots_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/325046007cf1e846.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/UndoRedo_16.png",
+    "sha256": "325046007cf1e8465df346549ae87a78d825b9a76ea8ee74ccffe1ce1bde58b3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/UndoRedo_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/325046007cf1e846.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/UndoRedo_Dark_16.png",
+    "sha256": "325046007cf1e8465df346549ae87a78d825b9a76ea8ee74ccffe1ce1bde58b3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/UndoRedo_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/666c67be1b3dca8b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Undock.png",
+    "sha256": "666c67be1b3dca8bfec0b9fc703bd295ef96863682f8e0bb44988722fdd654f4",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Undock.svg"
+   },
+   {
+    "asset": "thinkboxresources/3d0967503383806b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Undock2.png",
+    "sha256": "3d0967503383806b1a5ac3ba510a42164b594f96c49839c11cc7fd4fe33280d7",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Undock2.svg"
+   },
+   {
+    "asset": "thinkboxresources/3d0967503383806b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Undock2_Dark.png",
+    "sha256": "3d0967503383806b1a5ac3ba510a42164b594f96c49839c11cc7fd4fe33280d7",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Undock2_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/666c67be1b3dca8b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Undock_Dark.png",
+    "sha256": "666c67be1b3dca8bfec0b9fc703bd295ef96863682f8e0bb44988722fdd654f4",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Undock_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/c3f129bc82fba6d3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/User.png",
+    "sha256": "c3f129bc82fba6d35a0afa732b764039908e96525b7df5c1131c250c6e038e41",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/User.svg"
+   },
+   {
+    "asset": "thinkboxresources/c3f129bc82fba6d3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/User_16.png",
+    "sha256": "c3f129bc82fba6d35a0afa732b764039908e96525b7df5c1131c250c6e038e41",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/User_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/c3f129bc82fba6d3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Dark.png",
+    "sha256": "c3f129bc82fba6d35a0afa732b764039908e96525b7df5c1131c250c6e038e41",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/c3f129bc82fba6d3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Dark_16.png",
+    "sha256": "c3f129bc82fba6d35a0afa732b764039908e96525b7df5c1131c250c6e038e41",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0c4a036ccad10d69.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Group_16.png",
+    "sha256": "0c4a036ccad10d696bd4f53859f3dd72b82be3e3577828ccc3fc237232abf9bf",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Group_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/0c4a036ccad10d69.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Group_Dark_16.png",
+    "sha256": "0c4a036ccad10d696bd4f53859f3dd72b82be3e3577828ccc3fc237232abf9bf",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Group_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/ae7bd9cd2716b8a6.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Info_16.png",
+    "sha256": "ae7bd9cd2716b8a660467f2c7465a402f734108aa0c7e479437d29d3c07da0be",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Info_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/dbf94465e45fca8a.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Permissions_16.png",
+    "sha256": "dbf94465e45fca8a3fadf0c50b630f5abd28d849d63767a1cfb9e9963f5592c3",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/User_Permissions_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/df90aa0d174445f0.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Vertical_Split_16.png",
+    "sha256": "df90aa0d174445f0403515488c08d3e57f2afa6e49c00470859e9a8b2ad6154a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Vertical_Split_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/df90aa0d174445f0.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Vertical_Split_Dark_16.png",
+    "sha256": "df90aa0d174445f0403515488c08d3e57f2afa6e49c00470859e9a8b2ad6154a",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Vertical_Split_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/6f557235a925cb23.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Warning_16.png",
+    "sha256": "6f557235a925cb23ec50eaa893c6bbc22eaed2ea2114a0569c70e8f1176aae43",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Warning_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/6407246e6d8e888b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/WholeWord16_Dark.png",
+    "sha256": "6407246e6d8e888bd9e0b380d9ee45e46df9f9979ef2e647f17e651900586cff",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/WholeWord16_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/6407246e6d8e888b.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/WholeWord16_Light.png",
+    "sha256": "6407246e6d8e888bd9e0b380d9ee45e46df9f9979ef2e647f17e651900586cff",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/WholeWord16_Light.svg"
+   },
+   {
+    "asset": "thinkboxresources/1636c852ab7c7853.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Window.png",
+    "sha256": "1636c852ab7c78538d320b1486c4d3d3fbd0f3fbc1fecce12560ff06e1dd82e9",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Window.svg"
+   },
+   {
+    "asset": "thinkboxresources/1636c852ab7c7853.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Window_16.png",
+    "sha256": "1636c852ab7c78538d320b1486c4d3d3fbd0f3fbc1fecce12560ff06e1dd82e9",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Window_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/1636c852ab7c7853.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Window_Dark.png",
+    "sha256": "1636c852ab7c78538d320b1486c4d3d3fbd0f3fbc1fecce12560ff06e1dd82e9",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Window_Dark.svg"
+   },
+   {
+    "asset": "thinkboxresources/1636c852ab7c7853.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Window_Dark_16.png",
+    "sha256": "1636c852ab7c78538d320b1486c4d3d3fbd0f3fbc1fecce12560ff06e1dd82e9",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Window_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/3f4566932ee33355.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_16.png",
+    "sha256": "3f4566932ee333556eb4cd49a691f72d5e52cf87bd33ad743e0cf0c09dafbb8b",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/e16ad7fceadf1085.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_All_16.png",
+    "sha256": "e16ad7fceadf108520f5681d4f1cb8b6ed5be88aeb50055bd4a080774cfe1ce2",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_All_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/e16ad7fceadf1085.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_All_Dark_16.png",
+    "sha256": "e16ad7fceadf108520f5681d4f1cb8b6ed5be88aeb50055bd4a080774cfe1ce2",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_All_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/3f4566932ee33355.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_Dark_16.png",
+    "sha256": "3f4566932ee333556eb4cd49a691f72d5e52cf87bd33ad743e0cf0c09dafbb8b",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/d6f9cbcdb6f1c44e.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_Extents_16.png",
+    "sha256": "d6f9cbcdb6f1c44eb75cfbf3051a2feef28df2ca71cfec5c9d1ada869295b584",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_Extents_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/d6f9cbcdb6f1c44e.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_Extents_Dark_16.png",
+    "sha256": "d6f9cbcdb6f1c44eb75cfbf3051a2feef28df2ca71cfec5c9d1ada869295b584",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/Zoom_Extents_Dark_16.svg"
+   },
+   {
+    "asset": "thinkboxresources/a18412ea65db92c8.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/matchCase_Dark.png",
+    "sha256": "a18412ea65db92c8b809730ebc12054d855f6c4e0094b8da5ed01ceb6e1b81ff",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/matchCase_Dark.png"
+   },
+   {
+    "asset": "thinkboxresources/a18412ea65db92c8.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/matchCase_Light.png",
+    "sha256": "a18412ea65db92c8b809730ebc12054d855f6c4e0094b8da5ed01ceb6e1b81ff",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/matchCase_Light.png"
+   },
+   {
+    "asset": "thinkboxresources/a18412ea65db92c8.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/matchWholeWord_Dark.png",
+    "sha256": "a18412ea65db92c8b809730ebc12054d855f6c4e0094b8da5ed01ceb6e1b81ff",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/matchWholeWord_Dark.png"
+   },
+   {
+    "asset": "thinkboxresources/a18412ea65db92c8.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/matchWholeWord_Light.png",
+    "sha256": "a18412ea65db92c8b809730ebc12054d855f6c4e0094b8da5ed01ceb6e1b81ff",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/matchWholeWord_Light.png"
+   },
+   {
+    "asset": "thinkboxresources/d819983804fd24aa.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/regEx_Dark.png",
+    "sha256": "d819983804fd24aa5a3319e71a68ae59439808fbebad810689739aa573f6cbe8",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/regEx_Dark.png"
+   },
+   {
+    "asset": "thinkboxresources/d819983804fd24aa.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/regEx_Light.png",
+    "sha256": "d819983804fd24aa5a3319e71a68ae59439808fbebad810689739aa573f6cbe8",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/regEx_Light.png"
+   },
+   {
+    "asset": "thinkboxresources/b63e11539ffa6606.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/selectionFind_Dark.png",
+    "sha256": "b63e11539ffa6606c5268b119b6c3aeee8ec28a639cdee03198711147cbb709c",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/selectionFind_Dark.png"
+   },
+   {
+    "asset": "thinkboxresources/b63e11539ffa6606.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/selectionFind_Light.png",
+    "sha256": "b63e11539ffa6606c5268b119b6c3aeee8ec28a639cdee03198711147cbb709c",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/selectionFind_Light.png"
+   },
+   {
+    "asset": "thinkboxresources/940c3d11ed714847.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/small_user.png",
+    "sha256": "940c3d11ed714847f2175c4e1bcd88ddfdf28014203ea5a985c26578077f4c78",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/small_user.png"
+   },
+   {
+    "asset": "thinkboxresources/18868f0dbc2da4d3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/wrapAround_Dark.png",
+    "sha256": "18868f0dbc2da4d3e8dcb0edc60fa9da0eadd335ca6e3332de7e3a676740df4d",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/wrapAround_Dark.png"
+   },
+   {
+    "asset": "thinkboxresources/18868f0dbc2da4d3.bin",
+    "from": "ThinkboxUI/ThinkboxUI/Bitmaps/wrapAround_Light.png",
+    "sha256": "18868f0dbc2da4d3e8dcb0edc60fa9da0eadd335ca6e3332de7e3a676740df4d",
+    "to": "ThinkboxUI/ThinkboxUI/Bitmaps/wrapAround_Light.png"
+   }
+  ]
+ },
+ "format": 1
+}
