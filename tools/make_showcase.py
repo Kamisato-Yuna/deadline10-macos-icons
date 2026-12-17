@@ -1,4 +1,4 @@
-"""生成 README 展示图：原始位图 vs 矢量补丁（离屏渲染，无 GUI）。"""
+"""Generate the README showcase: source bitmaps vs vector replacements (offscreen, no GUI)."""
 import os, sys, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rcc import Rcc

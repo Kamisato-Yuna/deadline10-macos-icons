@@ -1,2 +1,4 @@
 .DS_Store
 *.new
+__pycache__/
+*.pyc

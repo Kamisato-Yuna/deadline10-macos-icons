@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""把 UI pyc 里对资源名的引用改到新名字（.png→.svg），并把 Dock/托盘图标指向磁盘 PNG。
+"""Update UI pyc resource references (.png→.svg) and point Dock/tray icons to disk PNGs.
 
-按名字重放、不依赖偏移；目标版本里没有的引用自动跳过。
+Replay by name without offsets; skip references missing from the target version.
 """
 import argparse
 import json
@@ -47,8 +47,8 @@ def build_fn(root):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--root', default='/Applications/Thinkbox/Deadline10')
-    ap.add_argument('--check', action='store_true', help='只统计将改动的文件数')
-    ap.add_argument('--backup-stamp', default=None, help='一次安装共用一个备份目录')
+    ap.add_argument('--check', action='store_true', help='Count files that would change')
+    ap.add_argument('--backup-stamp', default=None, help='Use one backup directory per install')
     args = ap.parse_args()
     ui = os.path.join(args.root, 'Resources', 'python3', 'UI')
     fn = build_fn(args.root)

@@ -1,12 +1,12 @@
-"""让 Deadline 的工具栏图标按 Retina 物理像素绘制。
+"""Draw Deadline toolbar icons at Retina's physical pixel resolution.
 
-Qt 5.12 的 QCommonStyle 在画 CE_ToolButtonLabel 时调用 QIcon::pixmap(iconSize)，
-这个重载把 devicePixelRatio 写死成 1 —— 16pt 的图标先栅格化成 16px，
-再被画笔放大 2 倍，Retina 下就是满屏方块台阶。
-这里改用 QIcon::paint()，它会把当前 painter 的 dpr 传下去，直接按 32px 渲染。
+Qt 5.12's QCommonStyle calls QIcon::pixmap(iconSize) when drawing CE_ToolButtonLabel.
+That overload hardcodes devicePixelRatio to 1: a 16 pt icon is rasterized at 16 px,
+then enlarged 2x by the painter, producing jagged blocks on Retina.
+Use QIcon::paint() instead; it passes the painter's dpr and renders directly at 32 px.
 
-模块导入是零成本的（不碰 Qt）；真正的 Qt 导入只在应用起来后发生一次。
-删掉 sitecustomize.py 里的 install() 调用即可完全还原。
+Importing this module does not touch Qt; Qt is imported once after the app starts.
+Remove the install() call in sitecustomize.py to fully revert.
 """
 import sys
 
@@ -31,7 +31,7 @@ _blank_icons = []
 
 
 def blank_icon():
-    """16×16 全透明占位图标（模块级，供 QMenuPlus 补丁复用）。"""
+    """16×16 fully transparent placeholder icon (module-level, reused by the QMenuPlus patch)."""
     from PyQt5.QtCore import Qt
     from PyQt5.QtGui import QIcon, QPixmap
 
@@ -43,7 +43,7 @@ def blank_icon():
 
 
 def make_style():
-    """构造 HiDpiStyle 实例（用于测试或手动安装）。"""
+    """Create a HiDpiStyle instance (for tests or manual installation)."""
     from PyQt5.QtCore import QRect, Qt
     from PyQt5.QtGui import QIcon
     from PyQt5.QtWidgets import (
@@ -55,7 +55,7 @@ def make_style():
     _transparent = []
 
     def _blank_icon():
-        """16×16 全透明的占位图标：只为让原样式把图标位留出来。"""
+        """16×16 fully transparent placeholder icon; reserves space for the base style."""
         if not _transparent:
             pm = QPixmap(16, 16)
             pm.fill(Qt.transparent)
@@ -80,7 +80,7 @@ def make_style():
                 tb = opt
                 if (isinstance(tb, QStyleOptionToolButton)
                         and not tb.icon.isNull() and not tb.text):
-                    # 背景、按下态、焦点框交给原样式，icon 置空免得它按 1x 画
+                    # Let the base style draw state and focus; clear the icon to avoid 1x rendering.
                     plain = QStyleOptionToolButton(tb)
                     plain.icon = QIcon()
                     super().drawControl(element, plain, painter, widget)
@@ -105,8 +105,8 @@ def make_style():
                         pass
                 if (isinstance(mi, QStyleOptionMenuItem)
                         and not mi.icon.isNull()):
-                    # 原样式的菜单布局用位图"物理尺寸"算居中，dpr=2 的图会被顶到上沿，
-                    # 所以先用透明占位图让它摆好文字，再自己按逻辑尺寸画图标。
+                    # The menu centers by bitmap "physical size", pushing dpr=2 icons to the top.
+                    # Use a transparent placeholder for layout, then draw the icon at logical size.
                     placeholder = QStyleOptionMenuItem(mi)
                     placeholder.icon = _blank_icon()
                     super().drawControl(element, placeholder, painter, widget)
@@ -128,12 +128,12 @@ def make_style():
 
 
 def install_pixmap_shim():
-    """让 QPixmap(':/…svg') 拿到 2x 位图。
+    """Render QPixmap(':/…svg') as a 2x bitmap.
 
-    Deadline 大量用 `QPixmap(资源路径)` 直接取图标（再包成 QIcon 或自己画），
-    这条路拿的是"自然尺寸、dpr=1"的图：Retina 下要么按 16px 放大出现锯齿，
-    要么把 24px 的图裁进 16px 的槽。这里给 QPixmap 打补丁：凡是 ':/' 开头的
-    .svg，按屏幕 dpr 渲染成物理像素位图并标上 dpr，逻辑尺寸仍是 16。
+    Deadline often reads icons directly with `QPixmap(resourcePath)` (then wraps them in QIcon
+    or draws them). This returns a "natural size, dpr=1" image: on Retina, 16 px is enlarged
+    with jagged edges, or 24 px is cropped into a 16 px slot. Patch QPixmap so ':/'-prefixed
+    .svg files render at screen dpr as physical pixels and carry that dpr; logical size stays 16.
     """
     from PyQt5 import QtGui
     from PyQt5.QtCore import QSize
@@ -155,9 +155,9 @@ def install_pixmap_shim():
                 try:
                     app = QApplication.instance() or QGuiApplication.instance()
                     dpr = app.primaryScreen().devicePixelRatio() if app else 1
-                    w, h = self.width(), self.height()   # 自然尺寸（16，逻辑像素）
+                    w, h = self.width(), self.height()   # Natural size (16 logical pixels)
                     if w > 1 and h > 1:
-                        # QIcon::pixmap 会自己乘屏幕 dpr，返回的位图已带 dpr
+                        # QIcon::pixmap scales by screen dpr and returns a bitmap with dpr metadata.
                         big = QIcon(path).pixmap(QSize(w, h))
                         if not big.isNull() and big.width() >= w:
                             Base.__init__(self, big)
@@ -170,12 +170,12 @@ def install_pixmap_shim():
 
 
 def install_icon_shim():
-    """`QIcon(来自 svg 资源的 QPixmap)` 改成按路径构造。
+    """Construct QIcon from the path for a QPixmap backed by an SVG resource.
 
-    QIcon 按位图构造时只认 `pixmap.size()`（物理像素），于是 2x 位图会让
-    菜单/列表把图标列算成 32pt —— 图标被顶偏、行高也变。按路径构造的 QIcon
-    是矢量的：`availableSizes()` 为空（布局按 iconSize 16 算），
-    而取图时 Qt 自己乘 dpr，正好是 32 物理像素。
+    A bitmap-based QIcon uses `pixmap.size()` (physical pixels), so a 2x image makes
+    menus and lists reserve 32 pt for the icon. This shifts the icon and increases row height.
+    A path-based QIcon stays vector: `availableSizes()` is empty (layout uses iconSize 16),
+    and Qt multiplies by dpr when rendering, giving 32 physical pixels.
     """
     from PyQt5 import QtGui
 
@@ -200,7 +200,7 @@ def install_icon_shim():
 
 
 def install_setstyle_trap():
-    """Deadline 启动后会自己 setStyle，把我们装的代理顶掉；这里守住这个入口。"""
+    """Deadline calls setStyle at startup and can replace our proxy; guard that entry point."""
     from PyQt5.QtWidgets import QApplication, QProxyStyle
 
     if getattr(QApplication, '_deadline_setstyle_trap', False):
@@ -209,7 +209,7 @@ def install_setstyle_trap():
     _state['orig_set_style'] = orig
 
     def setStyle(*args, **kwargs):
-        # QApplication.setStyle 是静态方法：实例调用时 Python 会把 self 塞进来，先剥掉
+        # QApplication.setStyle is static; instance calls pass self, so strip it first.
         if args and isinstance(args[0], QApplication):
             args = args[1:]
         orig(*args, **kwargs)
@@ -220,19 +220,19 @@ def install_setstyle_trap():
             if getattr(cur, '_deadline_hidpi', False):
                 return
             _state['wrapping'] = True
-            _log("trap: 当前=%s 是否我们=%s" % (type(cur).__name__, getattr(cur,'_deadline_hidpi',False)))
+            _log("style=%s ours=%s" % (type(cur).__name__, getattr(cur,'_deadline_hidpi',False)))
             try:
-                # 用新样式重新包一层，避免继续引用已经被替换掉的旧 base
+                # Wrap a new style to avoid referencing the replaced base style.
                 _state['style'] = make_style()
                 orig(_state['style'])
                 _state['done'] = True
                 now = QApplication.style()
-                _log("setStyle 被接管: 设的是 %s, 现在是 %s (同一个对象=%s)" % (
+                _log("setStyle intercepted: set=%s current=%s same_object=%s" % (
                     type(_state['style']).__name__, type(now).__name__, now is _state['style']))
             finally:
                 _state['wrapping'] = False
         except Exception as e:
-            _log("trap 失败: %r" % (e,))
+            _log("trap failed: %r" % (e,))
 
     QApplication.setStyle = setStyle
     QApplication._deadline_setstyle_trap = True
@@ -247,7 +247,7 @@ _BROWSE_NAMES = {
 
 
 def install_browse_button_sizes():
-    """浏览按钮在 25×20 时被 macOS 原生样式画坏（显示成缺字形）；统一成固定 34×26，保证一列对齐。"""
+    """macOS renders 25×20 browse buttons as missing glyphs; set them to 34×26 for alignment."""
     from PyQt5.QtCore import QObject, QEvent, QTimer
     from PyQt5.QtWidgets import QApplication, QPushButton
 
@@ -285,11 +285,11 @@ _qmp_state = {'tries': 0}
 
 
 def patch_qmenuplus():
-    """QMenuPlus 自己画菜单项，用 pixmap.width()（物理像素）算居中。
+    """QMenuPlus draws menu items and centers them using pixmap.width() (physical pixels).
 
-    Retina 下 32px 的图会被当成 32pt 的方框去居中，实际只画 16 → 图标整体上移、
-    左移，并被菜单左边缘裁掉。这里先让原实现用透明占位图排好版，再按逻辑尺寸
-    重新画一遍清晰图标。
+    On Retina, a 32 px icon is centered as a 32 pt square but drawn at 16 px.
+    This shifts it up and left and clips it at the menu edge. Use a transparent
+    placeholder for layout, then redraw the clear icon at logical size.
     """
     from PyQt5.QtCore import QRect, Qt
     from PyQt5.QtGui import QIcon
@@ -311,17 +311,17 @@ def patch_qmenuplus():
         try:
             if option is None or option.icon.isNull():
                 return orig(self, option, painter, widget)
-            # 不拷贝 option（QStyleSheetStyle 依赖 styleObject，拷贝会丢），
-            # 只把 icon 换成 16px 透明占位，让原实现按逻辑尺寸排好版面。
-            real = QIcon(option.icon)   # 必须拷贝：QStyleOption 的 icon 是写穿透的
+            # Do not copy option; QStyleSheetStyle needs styleObject, which a copy would lose.
+            # Replace only its icon with a 16 px transparent placeholder for logical-size layout.
+            real = QIcon(option.icon)   # Required: QStyleOption.icon is a write-through property.
             option.icon = blank_icon()
             orig(self, option, painter, widget)
             drew = True
 
             size = self.style().proxy().pixelMetric(
                 QStyle.PM_SmallIconSize, option, widget) or 16
-            # 与字节码一致：图标列 = QRect(rect.x()+4, rect.y(), max(maxIconWidth,20),
-            # rect.height())，再经 visualRect 做 RTL 镜像；图标居中于该列。
+            # Match the bytecode: icon column = QRect(rect.x()+4, rect.y(), max(maxIconWidth,20),
+            # rect.height()), then mirror with visualRect for RTL; center the icon in that column.
             checkcol = max(option.maxIconWidth, 20)
             column = QRect(int(option.rect.x() + 4), int(option.rect.y()),
                            int(checkcol), int(option.rect.height()))
@@ -339,17 +339,17 @@ def patch_qmenuplus():
             real.paint(painter, target, Qt.AlignCenter, mode, state)
             if 'menudraw' not in _logged:
                 _logged.add('menudraw')
-                _log("菜单图标已按逻辑尺寸重绘 rect=%s target=%s col=%s" % (
+                _log("Menu icon redrawn at logical size rect=%s target=%s col=%s" % (
                     option.rect, target, vcolumn))
         except Exception as e:
             if 'menuerr' not in _logged:
                 _logged.add('menuerr')
-                _log("paintAction 异常: %r" % (e,))
+                _log("paintAction error: %r" % (e,))
             try:
                 if real is not None:
-                    option.icon = real      # 还原真图标再兜底，免得画成占位
+                    option.icon = real      # Restore the real icon to avoid drawing a placeholder.
                     real = None
-                if not drew:                # 已画过就不再重画，避免文字叠两层
+                if not drew:                # Skip redraw if already drawn to avoid duplicate text.
                     orig(self, option, painter, widget)
             except Exception:
                 pass
@@ -362,7 +362,7 @@ def patch_qmenuplus():
 
     paintAction._deadline_hidpi_patched = True
     cls.paintAction = paintAction
-    _log("QMenuPlus.paintAction 已接管")
+    _log("QMenuPlus.paintAction patched")
     return True
 
 
@@ -370,12 +370,13 @@ _cgb_state = {'tries': 0}
 
 
 def patch_collapsible_groupbox():
-    """CollapsibleGroupBox 的标题被裁掉最后一个字形。
+    """The CollapsibleGroupBox title is clipped at the last glyph.
 
-    它的 paintEvent 用 `style().proxy().subControlRect(SC_GroupBoxLabel)` 拿标题
-    矩形，QCommonStyle 按它自己的字体量宽（比控件字体窄），而 drawItemText 用的是
-    控件字体 —— 差的几个像素就把尾字切了。这里照原逻辑重画，只把标题矩形放宽到
-    真实文本宽度。
+    Its paintEvent gets the title rectangle from
+    `style().proxy().subControlRect(SC_GroupBoxLabel)`. QCommonStyle measures it
+    with its narrower font, while drawItemText uses the widget font. The few
+    pixels of difference clip the final character. Keep the original logic and
+    widen only the title rectangle to the actual text width.
     """
     from PyQt5.QtCore import QRect, Qt
     from PyQt5.QtGui import QFontMetrics, QPainter, QPalette, QPen
@@ -410,7 +411,7 @@ def patch_collapsible_groupbox():
                 QStyle.CC_GroupBox, option, QStyle.SC_GroupBoxFrame, self)
             proxy.drawPrimitive(QStyle.PE_FrameGroupBox, frame, painter, self)
         if len(option.text) > 0:
-            # 标题按控件字体放宽，避免尾字被 style 的窄矩形裁掉
+            # Widen with the widget font to avoid clipping by the narrower style rectangle.
             need = QFontMetrics(self.font()).width(option.text) + 2
             need = min(need, max(textRect.width(), self.width() - textRect.left()))
             if need > textRect.width():
@@ -430,7 +431,7 @@ def patch_collapsible_groupbox():
 
     paintEvent._deadline_hidpi_patched = True
     cls.paintEvent = paintEvent
-    _log("CollapsibleGroupBox.paintEvent 已接管")
+    _log("CollapsibleGroupBox.paintEvent patched")
     return True
 
 
@@ -438,10 +439,11 @@ _pb_state = {'tries': 0}
 
 
 def patch_progress_bars():
-    """把关注度最高的两处进度条改平滑：圆角 + 抗锯齿 + 段间细缝。
+    """Smooth the main progress bars with rounded corners, antialiasing, and thin separators.
 
-    原实现用 drawRect/drawLine 硬边填色，Retina 下边缘发毛、段间 2px 空隙很生硬。
-    这里保持同样的入参和状态配色，只换绘制方式。
+    The original uses drawRect/drawLine with hard edges; on Retina, edges look rough
+    and the 2 px gaps between segments are harsh. Keep the same inputs and status
+    colors; change only the drawing method.
     """
     from PyQt5.QtCore import QRectF, Qt
     from PyQt5.QtGui import (
@@ -491,7 +493,7 @@ def patch_progress_bars():
                     painter.fillRect(QRectF(cur_x, top, seg, height),
                                      QBrush(grad))
                     if i != last:
-                        # 1px 半透明分隔线，代替整块间隙
+                        # 1 px translucent separator instead of a full gap.
                         painter.fillRect(
                             QRectF(cur_x + seg - 1, top, 1, height),
                             QColor(0, 0, 0, 40))
@@ -540,7 +542,7 @@ def patch_progress_bars():
 
     if (cls is not None or tcls is not None) and 'pb' not in _logged:
         _logged.add('pb')
-        _log("进度条绘制已接管")
+        _log("Progress bar drawing patched")
     return cls is not None or tcls is not None
 
 
@@ -571,7 +573,7 @@ def schedule_pb_patch():
 
 
 def schedule_qmenuplus_patch():
-    """QMenuPlusFiles 导入后再补丁；用定时器重试几次。"""
+    """Patch after QMenuPlusFiles is imported; retry a few times with a timer."""
     from PyQt5.QtCore import QTimer
 
     def attempt():
@@ -585,11 +587,11 @@ def schedule_qmenuplus_patch():
 
 
 def rebase_stylesheet(app):
-    """应用级样式表会让 Qt 用 QStyleSheetStyle 顶掉 app style。
+    """An application stylesheet makes Qt replace the app style with QStyleSheetStyle.
 
-    它在创建时把"当时的 app style"当作 base，所以只要在设置样式表之前先装好
-    我们的代理，QStyleSheetStyle 就会把 CE_MenuItem 之类委派给我们。
-    这里重放一次样式表，把 QSS 层重建在我们代理之上。
+    It uses the current app style as its base when created. Install our proxy
+    before setting the stylesheet so QStyleSheetStyle delegates CE_MenuItem and
+    related calls to it. Reapply the stylesheet to rebuild the QSS layer on our proxy.
     """
     try:
         ss = app.styleSheet()
@@ -600,15 +602,15 @@ def rebase_stylesheet(app):
         app.setStyleSheet('')
         orig_set(_state['style'])
         app.setStyleSheet(ss)
-        _log("样式表已重建在代理之上: 现在的 app.style=%s" % type(app.style()).__name__)
+        _log("Stylesheet rebuilt on proxy: current app.style=%s" % type(app.style()).__name__)
         return True
     except Exception as e:
-        _log("rebase 失败: %r" % (e,))
+        _log("rebase failed: %r" % (e,))
         return False
 
 
 def install_if_ready(*_args):
-    """QApplication 已就绪就把样式换掉，只换一次。"""
+    """Replace the style once QApplication is ready."""
     if _state['done']:
         return True
     try:
@@ -634,13 +636,13 @@ def install_if_ready(*_args):
             early = [m for m in sys.modules if m.startswith(
                 ('ThinkboxUI', 'DeadlineUI', 'DeadlineMonitor',
                  'DeadlineLauncher', 'DeadlineSlave'))]
-            _log("install 时刻已导入 UI 模块 %d 个: %s" % (
+            _log("UI modules imported at install: %d; sample=%s" % (
                 len(early), sorted(early)[:6]))
         except Exception:
             pass
         try:
-            _log("app.styleSheet 完整=%r" % (app.styleSheet(),))
-            _log("style 生效: 现在是 %s, base=%s" % (
+            _log("app.styleSheet full=%r" % (app.styleSheet(),))
+            _log("style active: current=%s, base=%s" % (
                 type(app.style()).__name__,
                 type(_state['style'].baseStyle()).__name__ if hasattr(_state['style'], 'baseStyle') else '?'))
         except Exception:
@@ -651,7 +653,7 @@ def install_if_ready(*_args):
 
 
 class _Hook:
-    """Deadline 的 UI 模块被导入时顺手检查一次，装上后就不再管。"""
+    """Check when a Deadline UI module is imported; stop after installation."""
 
     def find_spec(self, fullname, path=None, target=None):
         if not _state['done'] and fullname.startswith(_PREFIXES):
@@ -667,8 +669,8 @@ def install():
     if _state['hook'] is None:
         _state['hook'] = _Hook()
         sys.meta_path.insert(0, _state['hook'])
-    # 必须在任何 Deadline UI 模块导入之前替换 QPixmap / QIcon：
-    # 这些模块 import 时就把类绑进自己的全局，之后再换对它无效。
+    # Replace QPixmap / QIcon before importing any Deadline UI modules:
+    # They bind the classes at import time, so replacing them later has no effect.
     try:
         install_pixmap_shim()
         install_icon_shim()

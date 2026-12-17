@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""一次性：从「原始资源 + 已改好的资源」生成 assets/ 与 manifest.json（打包时用）。"""
+"""One-time: build assets/ and manifest.json from original and edited resources for packaging."""
 import hashlib
 import json
 import os
@@ -36,7 +36,7 @@ for res_name, orig, cur in PAIRS:
             if src in a and ext == 'svg':
                 items.append({'from': src, 'to': name, 'asset': None, 'payload': b[name]})
             else:
-                raise SystemExit('未匹配的新条目: %s' % name)
+                raise SystemExit('Unmatched new entry: %s' % name)
     for it in items:
         digest = hashlib.sha256(it.pop('payload')).hexdigest()
         rel = os.path.join(key, digest[:16] + '.bin')

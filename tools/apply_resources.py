@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把 manifest.json 里的替换/改名应用到客户端资源 pyc。"""
+"""Apply replacements and renames from manifest.json to client resource pyc files."""
 import argparse
 import hashlib
 import json
@@ -22,7 +22,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--root', default='/Applications/Thinkbox/Deadline10')
     ap.add_argument('--check', action='store_true')
-    ap.add_argument('--backup-stamp', default=None, help='一次安装共用一个备份目录')
+    ap.add_argument('--backup-stamp', default=None, help='Use one backup directory per install')
     args = ap.parse_args()
     man = json.load(open(os.path.join(HERE, 'manifest.json')))
     stamp = getattr(args, 'backup_stamp', None) or time.strftime('%Y%m%d-%H%M%S')
@@ -31,7 +31,7 @@ def main():
     for res_name, items in man['files'].items():
         path = os.path.join(args.root, PATHS[res_name])
         if not os.path.exists(path):
-            print('缺少资源文件，跳过:', path)
+            print('Resource file not found; skipping:', path)
             continue
         r = Rcc(path)
         have = set(r.names_of())
@@ -41,19 +41,19 @@ def main():
         for it in items:
             if it['from'] not in have:
                 if it['to'] in have:
-                    continue                      # 已经应用过
+                    continue                      # Already applied
                 missing.append(it['from'])
                 continue
             payload = open(os.path.join(HERE, 'assets', it['asset']), 'rb').read()
             assert hashlib.sha256(payload).hexdigest() == it['sha256']
             if it['to'] == it['from'] and cur.get(it['from']) == payload:
-                continue                          # 已经替换过
+                continue                          # Already replaced
             change[it['from']] = (it['to'], payload)
         if not change:
-            print(res_name, '已是最新（%d 条未匹配）' % len(missing))
+            print(res_name, 'Up to date (%d unmatched)' % len(missing))
             continue
         if args.check:
-            print(res_name, '将改', len(change), '条，未匹配', len(missing))
+            print(res_name, 'Would change', len(change), 'entries; unmatched', len(missing))
             total += len(change)
             continue
         out = r.rewrite(change)
@@ -61,16 +61,16 @@ def main():
         os.makedirs(bdir, exist_ok=True)
         shutil.copy2(path, os.path.join(bdir, res_name))
         open(path, 'wb').write(out)
-        # 回读校验
+        # Read-back verification
         r2 = Rcc(path)
         have2 = {e['name']: e['payload'] for e in r2.entries}
         bad = [k for k, (nk, pl) in change.items()
                if have2.get(nk) != pl or (nk != k and k in have2)]
-        print(res_name, '改', len(change), '条，未匹配', len(missing), '校验异常', len(bad))
+        print(res_name, 'Changed', len(change), 'unmatched', len(missing), 'errors', len(bad))
         if missing[:5]:
-            print('  未匹配示例:', missing[:5])
+            print('  Unmatched examples:', missing[:5])
         total += len(change)
-    print('完成，共改', total, '条' if args.check else '条；备份 ' + bak)
+    print('Done: changed', total, 'entries' if args.check else 'entries; backup ' + bak)
 
 
 if __name__ == '__main__':
